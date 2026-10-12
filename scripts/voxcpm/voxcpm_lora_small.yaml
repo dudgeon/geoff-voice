@@ -1,0 +1,34 @@
+# duo-voice VoxCPM2 LoRA recipe. Official defaults (conf/voxcpm_v2/voxcpm_finetune_lora.yaml @2.0.3) except paths,
+# num_workers (MPS) and noted items. run_lora.sh fills the paths via CLI overrides.
+pretrained_path: /Users/geoff/repos/duo-voice/models/hf/VoxCPM2
+train_manifest: /path/to/train.jsonl
+val_manifest: null
+sample_rate: 16000
+out_sample_rate: 48000
+batch_size: 2
+grad_accum_steps: 8       # effective batch 16
+num_workers: 2
+num_iters: 1000           # official default; for ~220 clips (~700 clips-epochs/16 = ~44 steps/epoch) this is ~23 epochs
+log_interval: 10
+valid_interval: 500
+save_interval: 100
+learning_rate: 0.0001
+weight_decay: 0.01
+warmup_steps: 20
+max_steps: 1000
+max_batch_tokens: 8192
+max_grad_norm: 1.0
+save_path: /path/to/ckpt
+tensorboard: /path/to/tb
+lambdas:
+  loss/diff: 1.0
+  loss/stop: 1.0
+lora:
+  enable_lm: true
+  enable_dit: true
+  enable_proj: false
+  r: 32
+  alpha: 32
+  dropout: 0.0
+device: mps
+amp_dtype: none           # fp32 on MPS; bfloat16 is experimental here
