@@ -5,9 +5,9 @@ train_manifest: /path/to/train.jsonl
 val_manifest: null
 sample_rate: 16000
 out_sample_rate: 48000
-batch_size: 2
-grad_accum_steps: 8       # effective batch 16
-num_workers: 2
+batch_size: 1
+grad_accum_steps: 4       # eff. batch 4 (small data, memory)
+num_workers: 0
 num_iters: 1000           # official default; for ~220 clips (~700 clips-epochs/16 = ~44 steps/epoch) this is ~23 epochs
 log_interval: 10
 valid_interval: 500
@@ -16,7 +16,7 @@ learning_rate: 0.0001
 weight_decay: 0.01
 warmup_steps: 20
 max_steps: 1000
-max_batch_tokens: 8192
+max_batch_tokens: 4096
 max_grad_norm: 1.0
 save_path: /path/to/ckpt
 tensorboard: /path/to/tb
