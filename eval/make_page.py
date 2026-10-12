@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Build eval/index.html (private, local, no network) from eval/scores.json + eval/lines.json."""
-import json
+import json, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
-S = json.loads((ROOT / "eval/scores.json").read_text())
+S = json.loads((ROOT / (sys.argv[1] if len(sys.argv) > 1 else "eval/scores.json")).read_text())   # make_page.py [scores file]
 lines = json.loads((ROOT / "eval/lines.json").read_text())
 systems = list(S["systems"])
 data = {"ref": S["reference"], "real": {k: v for k, v in S["real"].items() if k != "clips"}, "systems": {}, "lines": []}

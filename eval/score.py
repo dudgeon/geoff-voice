@@ -2,7 +2,7 @@
 """Score TTS systems on eval/lines.json. Usage:
   .venv-eval/bin/python -I eval/score.py [--systems a,b,c]    (hold the GPU lock if another job shares the Mac)
 SIM = cosine(ECAPA speaker embedding of clip, centroid of Geoff's real reference clips); WER via Parakeet.
-Writes eval/scores.json. Everything local."""
+Writes eval/scores.json (or --out FILE: use it for a new version, so the committed v1 numbers are not overwritten). Everything local."""
 import argparse, json, os, sys, time
 from pathlib import Path
 import numpy as np, soundfile as sf
@@ -98,7 +98,7 @@ def real_clips(lines):
     return T, "training"
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--systems", default="")
+    ap = argparse.ArgumentParser(); ap.add_argument("--systems", default=""); ap.add_argument("--out", default="eval/scores.json")
     a = ap.parse_args()
     lines = json.loads((ROOT / "eval/lines.json").read_text())
     out = ROOT / "eval/out"
@@ -138,7 +138,7 @@ def main():
                              "wer": mean(r["wer"] for r in rows), "wps": mean(r["wps"] for r in rows),
                              "n": len(rows), "lines": rows}
         print(f"scored {s}: {len(rows)} lines", file=sys.stderr)
-    (ROOT / "eval/scores.json").write_text(json.dumps(res, indent=1))
+    (ROOT / a.out).write_text(json.dumps(res, indent=1))
 
     f = lambda v, d=3: "-" if v is None else f"{v:.{d}f}"
     print(f"\nreference: {source} ({len(real)} clips)\n")
