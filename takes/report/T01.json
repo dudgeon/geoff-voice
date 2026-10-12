@@ -1,0 +1,198 @@
+{
+ "take": "T01",
+ "file": "T01.m4a",
+ "verdict": "REDO LINES (18)",
+ "redo_reasons": [],
+ "warnings": [
+  "source codec aac is lossy; Voice Memos should be set to Lossless"
+ ],
+ "source": {
+  "codec": "aac",
+  "sample_rate": 48000,
+  "bit_depth": null,
+  "channels": 2,
+  "duration": 66.709333
+ },
+ "duration_s": 66.65,
+ "wav_sample_rate": 48000,
+ "peak_dbfs": -4.34,
+ "clipped_samples": 0,
+ "lufs": -24.4,
+ "noise_floor_dbfs": -62.1,
+ "p10_frame_dbfs": -60.46,
+ "speech_rms_dbfs": -25.08,
+ "snr_db": 37.02,
+ "hum": null,
+ "wer": 0.031,
+ "header_heard": "",
+ "flagged_lines": [
+  18
+ ],
+ "missing_lines": [],
+ "retaken_lines": [],
+ "extra_speech": [],
+ "notes": [],
+ "lines": [
+  {
+   "text": "The birch canoe slid on the smooth planks.",
+   "heard": "The birch canoe slid on the smooth planks.",
+   "wer": 0.0,
+   "line": 1,
+   "start": 0.255,
+   "end": 4.0
+  },
+  {
+   "text": "Glue the sheet to the dark blue background.",
+   "heard": "Glue the sheet to the dark blue background.",
+   "wer": 0.0,
+   "line": 2,
+   "start": 4.0,
+   "end": 7.2
+  },
+  {
+   "text": "It's easy to tell the depth of a well.",
+   "heard": "It's easy to tell the depth of a",
+   "wer": 0.111,
+   "line": 3,
+   "start": 7.2,
+   "end": 9.28
+  },
+  {
+   "text": "These days a chicken leg is a rare dish.",
+   "heard": "These days a chicken leg is a rare dish.",
+   "wer": 0.0,
+   "line": 4,
+   "start": 10.16,
+   "end": 13.6
+  },
+  {
+   "text": "Rice is often served in round bowls.",
+   "heard": "Rice is often served in round bowls.",
+   "wer": 0.0,
+   "line": 5,
+   "start": 13.6,
+   "end": 17.12
+  },
+  {
+   "text": "The juice of lemons makes fine punch.",
+   "heard": "The juice of lemons makes fine punch.",
+   "wer": 0.0,
+   "line": 6,
+   "start": 17.12,
+   "end": 20.4
+  },
+  {
+   "text": "The box was thrown beside the parked truck.",
+   "heard": "The box was thrown beside the parked truck.",
+   "wer": 0.0,
+   "line": 7,
+   "start": 20.4,
+   "end": 24.16
+  },
+  {
+   "text": "Four hours of steady work faced us.",
+   "heard": "Four hours of steady work face us.",
+   "wer": 0.143,
+   "line": 8,
+   "start": 24.16,
+   "end": 27.68
+  },
+  {
+   "text": "A large size in stockings is hard to sell.",
+   "heard": "A large size in stockings is hard to sell.",
+   "wer": 0.0,
+   "line": 9,
+   "start": 27.68,
+   "end": 31.52
+  },
+  {
+   "text": "The boy was there when the sun rose.",
+   "heard": "The boy was there when the sun rose.",
+   "wer": 0.0,
+   "line": 10,
+   "start": 31.52,
+   "end": 34.4
+  },
+  {
+   "text": "A rod is used to catch pink salmon.",
+   "heard": "A rod is used to catch pink salmon.",
+   "wer": 0.0,
+   "line": 11,
+   "start": 34.4,
+   "end": 37.44
+  },
+  {
+   "text": "The source of the huge river is the clear spring.",
+   "heard": "The source of a huge river is the clear spring.",
+   "wer": 0.1,
+   "line": 12,
+   "start": 37.44,
+   "end": 41.12
+  },
+  {
+   "text": "Kick the ball straight and follow through.",
+   "heard": "Kick the ball straight and follow through.",
+   "wer": 0.0,
+   "line": 13,
+   "start": 41.12,
+   "end": 43.76
+  },
+  {
+   "text": "Help the woman get back to her feet.",
+   "heard": "Help the woman get back to her feet.",
+   "wer": 0.0,
+   "line": 14,
+   "start": 43.76,
+   "end": 46.32
+  },
+  {
+   "text": "A pot of tea helps to pass the evening.",
+   "heard": "A pot of tea helps to pass the evening.",
+   "wer": 0.0,
+   "line": 15,
+   "start": 46.32,
+   "end": 49.84
+  },
+  {
+   "text": "Smoky fires lack flame and heat.",
+   "heard": "Smoky fires lack flame and heat.",
+   "wer": 0.0,
+   "line": 16,
+   "start": 49.84,
+   "end": 52.96
+  },
+  {
+   "text": "The soft cushion broke the man's fall.",
+   "heard": "The soft cushion broke the man's fall.",
+   "wer": 0.0,
+   "line": 17,
+   "start": 52.96,
+   "end": 56.32
+  },
+  {
+   "text": "The salt breeze came across from the sea.",
+   "heard": "The salt breeze came from across the sea.",
+   "wer": 0.25,
+   "line": 18,
+   "start": 56.32,
+   "end": 59.52
+  },
+  {
+   "text": "The girl at the booth sold fifty bonds.",
+   "heard": "The girl at the booth sold fifty bonds.",
+   "wer": 0.0,
+   "line": 19,
+   "start": 59.52,
+   "end": 62.72
+  },
+  {
+   "text": "The small pup gnawed a hole in the sock.",
+   "heard": "The small pup gnawed a hole in the sock.",
+   "wer": 0.0,
+   "line": 20,
+   "start": 62.72,
+   "end": 66.615
+  }
+ ],
+ "asr_words": 160
+}

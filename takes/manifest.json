@@ -1,0 +1,156 @@
+{
+ "_note": "Geoff's own recordings (Voice Memos, AAC .m4a, 48 kHz). Cut into one clip per script line under takes/seg/<take>/. T00 is the voice's reference clip; T01-T03 trained geoff-voxcpm2 v1. See CONSENT.md.",
+ "takes": {
+  "T00": {
+   "split": "ref",
+   "script_lines": 4,
+   "raw": "T00.m4a",
+   "sha256": "cbec3f974924e7356bf2f28e5c7ec008f8ea33d40269a252029ea753ccd6be9d",
+   "clips": 1,
+   "clips_flagged_or_dropped": 0,
+   "clip_minutes": 0.28,
+   "duration_s": 18.26,
+   "verdict": "REDO LINES (1)",
+   "snr_db": 38.71,
+   "wer": 0.038
+  },
+  "T01": {
+   "split": "train",
+   "script_lines": 20,
+   "raw": "T01.m4a",
+   "sha256": "a70e9e0ba748273f77a6144df63384fadafef8081ecf1c0f3e34de726d531fcf",
+   "clips": 20,
+   "clips_flagged_or_dropped": 0,
+   "clip_minutes": 1.09,
+   "duration_s": 66.65,
+   "verdict": "REDO LINES (18)",
+   "snr_db": 37.02,
+   "wer": 0.031
+  },
+  "T02": {
+   "split": "train",
+   "script_lines": 20,
+   "raw": "T02.m4a",
+   "sha256": "6729466c7e34f8a49710c9e8d12f6915fd0971fd6620bb328ebe9dafbe37f42e",
+   "clips": 20,
+   "clips_flagged_or_dropped": 1,
+   "clip_minutes": 1.28,
+   "duration_s": 78.93,
+   "verdict": "REDO LINES (4)",
+   "snr_db": 46.63,
+   "wer": 0.024
+  },
+  "T03": {
+   "split": "train",
+   "script_lines": 18,
+   "raw": "T03.m4a",
+   "sha256": "63599801bd8b5e670a8317d8247f15678462cee4d46e19be7786d58869738415",
+   "clips": 18,
+   "clips_flagged_or_dropped": 0,
+   "clip_minutes": 1.09,
+   "duration_s": 65.62,
+   "verdict": "PASS",
+   "snr_db": 43.47,
+   "wer": 0.0
+  },
+  "T04": {
+   "split": "train",
+   "script_lines": 8,
+   "raw": null,
+   "sha256": null,
+   "clips": 0,
+   "clips_flagged_or_dropped": 0,
+   "clip_minutes": 0.0
+  },
+  "T05": {
+   "split": "train",
+   "script_lines": 9,
+   "raw": null,
+   "sha256": null,
+   "clips": 0,
+   "clips_flagged_or_dropped": 0,
+   "clip_minutes": 0.0
+  },
+  "T06": {
+   "split": "train",
+   "script_lines": 8,
+   "raw": null,
+   "sha256": null,
+   "clips": 0,
+   "clips_flagged_or_dropped": 0,
+   "clip_minutes": 0.0
+  },
+  "T07": {
+   "split": "train",
+   "script_lines": 5,
+   "raw": null,
+   "sha256": null,
+   "clips": 0,
+   "clips_flagged_or_dropped": 0,
+   "clip_minutes": 0.0
+  },
+  "T08": {
+   "split": "train",
+   "script_lines": 15,
+   "raw": null,
+   "sha256": null,
+   "clips": 0,
+   "clips_flagged_or_dropped": 0,
+   "clip_minutes": 0.0
+  },
+  "T09": {
+   "split": "train",
+   "script_lines": 15,
+   "raw": null,
+   "sha256": null,
+   "clips": 0,
+   "clips_flagged_or_dropped": 0,
+   "clip_minutes": 0.0
+  },
+  "T10": {
+   "split": "train",
+   "script_lines": 14,
+   "raw": null,
+   "sha256": null,
+   "clips": 0,
+   "clips_flagged_or_dropped": 0,
+   "clip_minutes": 0.0
+  },
+  "T11": {
+   "split": "train",
+   "script_lines": 15,
+   "raw": null,
+   "sha256": null,
+   "clips": 0,
+   "clips_flagged_or_dropped": 0,
+   "clip_minutes": 0.0
+  },
+  "T12": {
+   "split": "train",
+   "script_lines": 11,
+   "raw": null,
+   "sha256": null,
+   "clips": 0,
+   "clips_flagged_or_dropped": 0,
+   "clip_minutes": 0.0
+  },
+  "H1": {
+   "split": "heldout",
+   "script_lines": 6,
+   "raw": null,
+   "sha256": null,
+   "clips": 0,
+   "clips_flagged_or_dropped": 0,
+   "clip_minutes": 0.0
+  },
+  "H2": {
+   "split": "heldout",
+   "script_lines": 7,
+   "raw": null,
+   "sha256": null,
+   "clips": 0,
+   "clips_flagged_or_dropped": 0,
+   "clip_minutes": 0.0
+  }
+ }
+}

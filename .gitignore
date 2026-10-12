@@ -1,12 +1,18 @@
-.gpu.lock/
-.venv*/
+# Environments, models and scratch: made by setup.sh, never committed
 .venv/
-*.m4a
-*.safetensors
-*.wav
-data/
-eval/
-models/
-runs/
-takes/
+.venv-eval/
 __pycache__/
+.gpu.lock/
+.DS_Store
+models/
+data/
+runs/
+# Generated evaluation output (clips from every system, listening pages); eval/scores.json and RESULTS.md are kept
+eval/out/
+eval/raw/
+eval/listen/
+eval/index.html
+# takes/wav is the checker's 48 kHz/24-bit conversion of takes/raw: tools/check_take.py makes it again
+takes/wav/
+# Training state is large and not needed to speak: only a packaged voice folder (train/package_voice.py) is kept
+optimizer.pth

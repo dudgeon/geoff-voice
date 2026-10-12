@@ -1,0 +1,198 @@
+{
+ "take": "T02",
+ "file": "T02.m4a",
+ "verdict": "REDO LINES (4)",
+ "redo_reasons": [],
+ "warnings": [
+  "source codec aac is lossy; Voice Memos should be set to Lossless"
+ ],
+ "source": {
+  "codec": "aac",
+  "sample_rate": 48000,
+  "bit_depth": null,
+  "channels": 2,
+  "duration": 78.997333
+ },
+ "duration_s": 78.93,
+ "wav_sample_rate": 48000,
+ "peak_dbfs": -5.98,
+ "clipped_samples": 0,
+ "lufs": -25.5,
+ "noise_floor_dbfs": -72.29,
+ "p10_frame_dbfs": -62.2,
+ "speech_rms_dbfs": -25.66,
+ "snr_db": 46.63,
+ "hum": null,
+ "wer": 0.024,
+ "header_heard": "",
+ "flagged_lines": [
+  4
+ ],
+ "missing_lines": [],
+ "retaken_lines": [],
+ "extra_speech": [],
+ "notes": [],
+ "lines": [
+  {
+   "text": "Thursday's weather should be cooler, with a chance of thunder near the shore.",
+   "heard": "Thursday's weather should be cooler with a chance of thunder near the shore.",
+   "wer": 0.0,
+   "line": 1,
+   "start": 0.415,
+   "end": 5.44
+  },
+  {
+   "text": "She measured the azure fabric twice, then usually cut it once.",
+   "heard": "She measured the azure fabric twice, then usually cut it once.",
+   "wer": 0.0,
+   "line": 2,
+   "start": 5.44,
+   "end": 10.56
+  },
+  {
+   "text": "Joy enjoyed the choir's rehearsal of the oyster song.",
+   "heard": "Joy enjoyed the choir's rehearsal of the oyster song.",
+   "wer": 0.0,
+   "line": 3,
+   "start": 10.56,
+   "end": 14.64
+  },
+  {
+   "text": "The genie judged each wish with a raised eyebrow.",
+   "heard": "The genie judged each wish with raised",
+   "wer": 0.222,
+   "line": 4,
+   "start": 14.64,
+   "end": 17.28
+  },
+  {
+   "text": "Whether or not the weather clears, we'll leave at eight.",
+   "heard": "Whether or not the weather clears, we'll leave at eight.",
+   "wer": 0.0,
+   "line": 5,
+   "start": 18.8,
+   "end": 22.4
+  },
+  {
+   "text": "A thoughtful youth bathed the three wet puppies.",
+   "heard": "A thoughtful youth bathed the three wet puppies.",
+   "wer": 0.0,
+   "line": 6,
+   "start": 22.4,
+   "end": 26.24
+  },
+  {
+   "text": "Vivid violet vines covered the villa's wall.",
+   "heard": "Vivid violet vines covered the villa's wall.",
+   "wer": 0.0,
+   "line": 7,
+   "start": 26.24,
+   "end": 29.68
+  },
+  {
+   "text": "Zoe's zany zebra zigzagged through the zoo.",
+   "heard": "Zoe's zanay zebra zigzagged through the zoo.",
+   "wer": 0.143,
+   "line": 8,
+   "start": 29.68,
+   "end": 34.08
+  },
+  {
+   "text": "The quick brown fox jumps over the lazy dog.",
+   "heard": "The quick brown fox jumps over the lazy dog.",
+   "wer": 0.0,
+   "line": 9,
+   "start": 34.08,
+   "end": 37.84
+  },
+  {
+   "text": "Pack my box with five dozen liquor jugs.",
+   "heard": "Pack my box with five dozen liquor jugs.",
+   "wer": 0.0,
+   "line": 10,
+   "start": 37.84,
+   "end": 41.44
+  },
+  {
+   "text": "Should Sean choose cheese or shellfish for lunch?",
+   "heard": "Should Sean choose cheese or shellfish for lunch.",
+   "wer": 0.0,
+   "line": 11,
+   "start": 41.44,
+   "end": 45.44
+  },
+  {
+   "text": "Hugh's huge hound hid behind the hedge.",
+   "heard": "Hugh's huge hound hid behind the hedge.",
+   "wer": 0.0,
+   "line": 12,
+   "start": 45.44,
+   "end": 48.88
+  },
+  {
+   "text": "The yellow yacht yawed in the yearly regatta.",
+   "heard": "The yellow yacht yawed in the yearly regatta.",
+   "wer": 0.0,
+   "line": 13,
+   "start": 48.88,
+   "end": 52.72
+  },
+  {
+   "text": "Ruth's truth was rarely ruthless.",
+   "heard": "Ruth's truth was rarely ruthless.",
+   "wer": 0.0,
+   "line": 14,
+   "start": 52.72,
+   "end": 56.08
+  },
+  {
+   "text": "Leisure and pleasure are measured in treasure.",
+   "heard": "Leisure and pleasure are measured in treasure.",
+   "wer": 0.0,
+   "line": 15,
+   "start": 56.08,
+   "end": 59.28
+  },
+  {
+   "text": "Wendy wondered why the wind went west.",
+   "heard": "Wendy wondered why the wind went west.",
+   "wer": 0.0,
+   "line": 16,
+   "start": 59.28,
+   "end": 62.56
+  },
+  {
+   "text": "The garage door groaned, then jammed halfway.",
+   "heard": "The garage door groaned, then jammed halfway.",
+   "wer": 0.0,
+   "line": 17,
+   "start": 62.56,
+   "end": 66.48
+  },
+  {
+   "text": "Ask the clerk for six crisp sheets of paper.",
+   "heard": "Ask the clerk for six crisp sheets of paper.",
+   "wer": 0.0,
+   "line": 18,
+   "start": 66.48,
+   "end": 70.24
+  },
+  {
+   "text": "An honest answer often earns an hour of thanks.",
+   "heard": "An honest answer often arm earns an hour of thanks.",
+   "wer": 0.111,
+   "line": 19,
+   "start": 70.24,
+   "end": 75.52
+  },
+  {
+   "text": "Unique ideas rarely arrive on schedule.",
+   "heard": "Unique ideas rarely arrive on schedule.",
+   "wer": 0.0,
+   "line": 20,
+   "start": 75.52,
+   "end": 78.815
+  }
+ ],
+ "asr_words": 164
+}

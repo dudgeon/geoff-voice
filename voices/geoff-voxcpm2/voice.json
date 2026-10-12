@@ -1,0 +1,40 @@
+{
+  "name": "geoff-voxcpm2",
+  "version": 1,
+  "engine": "voxcpm2",
+  "description": "Geoff Dudgeon's voice: VoxCPM2 with a LoRA fine-tuned on 3.4 minutes of his takes (T01-T03), step 100 of 150.",
+  "base": {
+    "hf_repo": "openbmb/VoxCPM2",
+    "revision": "32279effe8c19989596f05d353d1447f51d9e915"
+  },
+  "lora": ".",
+  "ref_wav": "reference.wav",
+  "ref_text_file": "reference.txt",
+  "seed": 0,
+  "tempo": 1,
+  "trained": {
+    "date": "2026-10-12",
+    "takes": [
+      "T01",
+      "T02",
+      "T03"
+    ],
+    "clips": 57,
+    "minutes": 3.4,
+    "recipe": "train/lora.yaml",
+    "step": 100,
+    "of_steps": 150,
+    "hardware": "Mac mini, 32 GB, MPS fp32, 7 s/step"
+  },
+  "eval": {
+    "date": "2026-10-12",
+    "set": "25 lines: 13 held-out text, 12 Duo video lines",
+    "speaker_similarity_held_out": 0.8,
+    "speaker_similarity_video": 0.834,
+    "real_vs_real_ceiling": 0.768,
+    "wer_percent": 1.8,
+    "words_per_second": 2.97,
+    "details": "eval/RESULTS.md"
+  },
+  "note": "Spellings a caller wants said differently (--said) are the caller's own, not part of the voice."
+}

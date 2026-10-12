@@ -1,0 +1,96 @@
+real reference: 58 training clips
+real T01_01: sim 0.860
+real T01_02: sim 0.790
+real T01_03: sim 0.671
+real T01_04: sim 0.732
+real T01_05: sim 0.803
+real T01_06: sim 0.865
+real T01_07: sim 0.821
+real T01_08: sim 0.740
+real T01_09: sim 0.804
+real T01_10: sim 0.806
+real T01_11: sim 0.793
+real T01_12: sim 0.719
+real T01_13: sim 0.724
+real T01_14: sim 0.700
+real T01_15: sim 0.741
+real T01_16: sim 0.780
+real T01_17: sim 0.827
+real T01_18: sim 0.814
+real T01_19: sim 0.770
+real T01_20: sim 0.809
+real T02_01: sim 0.809
+real T02_02: sim 0.879
+real T02_03: sim 0.838
+real T02_04: sim 0.766
+real T02_05: sim 0.754
+real T02_06: sim 0.754
+real T02_07: sim 0.800
+real T02_08: sim 0.801
+real T02_09: sim 0.847
+real T02_10: sim 0.812
+real T02_11: sim 0.777
+real T02_12: sim 0.780
+real T02_13: sim 0.754
+real T02_14: sim 0.592
+real T02_15: sim 0.679
+real T02_16: sim 0.720
+real T02_17: sim 0.757
+real T02_18: sim 0.736
+real T02_19: sim 0.786
+real T02_20: sim 0.810
+real T03_01: sim 0.884
+real T03_02: sim 0.853
+real T03_03: sim 0.877
+real T03_04: sim 0.865
+real T03_05: sim 0.786
+real T03_06: sim 0.911
+real T03_07: sim 0.853
+real T03_08: sim 0.826
+real T03_09: sim 0.742
+real T03_10: sim 0.829
+real T03_11: sim 0.640
+real T03_12: sim 0.677
+real T03_13: sim 0.893
+real T03_14: sim 0.605
+real T03_15: sim 0.793
+real T03_16: sim 0.469
+real T03_17: sim 0.432
+real T03_18: sim 0.576
+scored f5-sft-200: 25 lines
+scored f5-sft-400: 25 lines
+scored f5-sft-600: 25 lines
+scored fish-s2pro-zeroshot: 25 lines
+scored higgs3-zeroshot: 25 lines
+scored qwen-sft-e2: 25 lines
+scored qwen-sft-e4: 25 lines
+scored qwen-sft-e6: 25 lines
+scored qwen-zeroshot: 25 lines
+scored voxcpm2-lora-: 25 lines
+scored voxcpm2-lora-100: 25 lines
+scored voxcpm2-lora-149: 25 lines
+scored voxcpm2-lora-150: 25 lines
+scored voxcpm2-lora-50: 25 lines
+scored voxcpm2-zeroshot: 25 lines
+(88s)
+
+reference: training (58 clips)
+
+system                    SIM held  SIM video     WER   wps  n
+real (ceiling)               0.768          -   0.027  2.41  58
+f5-sft-200                   0.663      0.694   0.486  4.91  25
+f5-sft-400                   0.675      0.705   0.499  4.91  25
+f5-sft-600                   0.683      0.721   0.476  4.91  25
+fish-s2pro-zeroshot          0.658      0.703   0.022  3.45  25
+higgs3-zeroshot              0.671      0.702   0.019  3.11  25
+qwen-sft-e2                  0.309      0.477   0.426  2.01  25
+qwen-sft-e4                  0.161      0.136   0.741  1.38  25
+qwen-sft-e6                  0.154      0.089   0.765  1.44  25
+qwen-zeroshot                0.747      0.770   0.010  3.32  25
+voxcpm2-lora-                0.695      0.743   0.011  3.08  25
+voxcpm2-lora-100             0.800      0.834   0.018  2.97  25
+voxcpm2-lora-149             0.792      0.841   0.017  2.96  25
+voxcpm2-lora-150             0.792      0.841   0.017  2.96  25
+voxcpm2-lora-50              0.760      0.814   0.014  2.70  25
+voxcpm2-zeroshot             0.695      0.743   0.011  3.08  25
+wrote eval/index.html

@@ -1,0 +1,10 @@
+#!/bin/bash
+# Speak text in Geoff's voice: bin/speak --text "Hello." --out out/   (see geoff_voice/speak.py or `bin/speak --help`)
+# Runs under the repo's .venv, which ./setup.sh makes. Works from any directory and through a symlink.
+set -eu
+src="${BASH_SOURCE[0]}"
+while [ -L "$src" ]; do d="$(cd -P "$(dirname "$src")" && pwd)"; src="$(readlink "$src")"; [[ "$src" != /* ]] && src="$d/$src"; done
+root="$(cd -P "$(dirname "$src")/.." && pwd)"
+py="$root/.venv/bin/python"
+[ -x "$py" ] || { echo "speak: $root/.venv isn't there. Run $root/setup.sh first." >&2; exit 2; }
+exec env PYTORCH_ENABLE_MPS_FALLBACK=1 "$py" -I "$root/geoff_voice/speak.py" "$@"

@@ -1,0 +1,65 @@
+{
+ "take": "T00",
+ "file": "T00.m4a",
+ "verdict": "REDO LINES (1)",
+ "redo_reasons": [],
+ "warnings": [
+  "source codec aac is lossy; Voice Memos should be set to Lossless"
+ ],
+ "source": {
+  "codec": "aac",
+  "sample_rate": 48000,
+  "bit_depth": null,
+  "channels": 2,
+  "duration": 18.325333
+ },
+ "duration_s": 18.26,
+ "wav_sample_rate": 48000,
+ "peak_dbfs": -10.34,
+ "clipped_samples": 0,
+ "lufs": -27.9,
+ "noise_floor_dbfs": -66.15,
+ "p10_frame_dbfs": -65.05,
+ "speech_rms_dbfs": -27.43,
+ "snr_db": 38.71,
+ "hum": null,
+ "wer": 0.038,
+ "header_heard": "",
+ "flagged_lines": [
+  1
+ ],
+ "missing_lines": [],
+ "retaken_lines": [],
+ "extra_speech": [],
+ "notes": [
+  "T00: 1 reading(s) found; cleanest is reading 1 (WER 0.038, SNR 38.7 dB)",
+  "  reading 1: WER 0.038 SNR 38.7 dB 1.5-18.18 s"
+ ],
+ "lines": [
+  {
+   "text": "Hi, I'm Geoff.",
+   "heard": "Hi, I'm",
+   "wer": 0.333,
+   "line": 1
+  },
+  {
+   "text": "I built Duo because I kept losing track of my Claude Code sessions.",
+   "heard": "I built Duo because I kept losing track of my Claude Code sessions.",
+   "wer": 0.0,
+   "line": 2
+  },
+  {
+   "text": "Every project had its own pile of terminals, folders and notes.",
+   "heard": "Every project had its own pile of terminals, folders, and notes,",
+   "wer": 0.0,
+   "line": 3
+  },
+  {
+   "text": "So I put them all in one window, where I can see what's running, what's waiting on me, and pick up right where I left off.",
+   "heard": "so I put them all in one window where I can see what's running, what's waiting on me, and pick up where I left off.",
+   "wer": 0.038,
+   "line": 4
+  }
+ ],
+ "asr_words": 52
+}

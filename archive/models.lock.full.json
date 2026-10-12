@@ -1,0 +1,92 @@
+{
+  "hf": {
+    "Qwen/Qwen3-TTS-12Hz-1.7B-Base": "fd4b254389122332181a7c3db7f27e918eec64e3",
+    "Qwen/Qwen3-TTS-12Hz-0.6B-Base": "5d83992436eae1d760afd27aff78a71d676296fc",
+    "Qwen/Qwen3-TTS-Tokenizer-12Hz": "7dd38ad4e9bad454aae9cd937d0cd577604fe229"
+  },
+  "git": {
+    "QwenLM/Qwen3-TTS": "022e286b98fbec7e1e916cb940cdf532cd9f488e"
+  },
+  "pip": {
+    "qwen-tts": "0.1.1 (PyPI; identical to repo qwen_tts/ at that commit)",
+    "torch": "2.14.1",
+    "transformers": "4.57.3"
+  },
+  "note": "weights downloaded at latest revision on 2026-10-11 into models/hf/<name>; sha is main at that time",
+  "voxcpm2": {
+    "hf_repo": "openbmb/VoxCPM2",
+    "hf_revision": "32279effe8c19989596f05d353d1447f51d9e915",
+    "local": "models/hf/VoxCPM2",
+    "files": [
+      "model.safetensors",
+      "audiovae.pth",
+      "config.json",
+      "tokenizer.json",
+      "tokenizer_config.json",
+      "special_tokens_map.json",
+      "tokenization_voxcpm2.py"
+    ],
+    "license": "Apache-2.0",
+    "denoiser": "not downloaded (ZipEnhancer skipped)",
+    "code_repo": "https://github.com/OpenBMB/VoxCPM",
+    "code_tag": "2.0.3",
+    "code_commit": "19b6bf7590025418821a86dcb817504e0ad7e5df",
+    "code_local": "models/src/VoxCPM@2.0.3",
+    "pip": "voxcpm==2.0.3",
+    "venv": ".venv-voxcpm (python 3.12)"
+  },
+  "f5tts": {
+    "pip": "f5-tts==1.1.22 (venv .venv-f5, torch 2.14.1, py3.12)",
+    "git": {
+      "SWivid/F5-TTS": "tag 1.1.22 = 9c614e9657089213efc6a7421b30630be138a3f5",
+      "local": "models/src/F5-TTS@1.1.22"
+    },
+    "hf": {
+      "SWivid/F5-TTS": {
+        "revision": "84e5a410d9cead4de2f847e7c9369a6440bdfaca",
+        "files": [
+          "F5TTS_v1_Base/model_1250000.safetensors",
+          "F5TTS_v1_Base/vocab.txt"
+        ],
+        "local": "models/hf/F5TTS_v1_Base"
+      },
+      "charactr/vocos-mel-24khz": {
+        "revision": "0feb3fdd929bcd6649e0e7c5a688cf7dd012ef21",
+        "local": "models/hf/vocos-mel-24khz"
+      }
+    },
+    "license": "weights CC-BY-NC-4.0 (accepted by owner), code MIT"
+  },
+  "fish_s2_pro_mlx_4bit": {
+    "hf_repo": "majentik/fishaudio-s2-pro-MLX-4bit",
+    "hf_revision": "dda28aa6e33fe946826792e3feb643e9c463b75f",
+    "local": "models/hf/fish-s2-pro-mlx-4bit",
+    "note": "third-party 4-bit quant of fishaudio/s2-pro (base rev 1de9996b6be38b745688de084d87a5633f714e4e); codec.pth is the original fp codec",
+    "license": "Fish Audio Research License (non-commercial)",
+    "pip": "mlx-audio==0.5.8 (native fish_qwen3_omni)",
+    "venv": ".venv-fish (python 3.12)",
+    "script": "scripts/fish/zeroshot.py",
+    "extra_files": {
+      "codec.safetensors": "from mlx-community/fish-audio-s2-pro-bf16 @ eccd57bf5c1ebc13cb2f993df867f4e49931a36a (majentik repo ships codec.pth only; mlx-audio 0.5.8 then silently loads LM weights as codec -> noise)"
+    }
+  },
+  "higgs_tts_3_4b": {
+    "hf_repo": "bosonai/higgs-tts-3-4b",
+    "hf_revision": "239f63fb7b02b1aa085f98d9efae5e35cc5523e8",
+    "local": "models/hf/higgs-tts-3-4b",
+    "note": "original bf16 weights (8.7 GB); the aufklarer MLX bf16 port (rev 88ea5e08...) is Swift/soniqo format and was NOT used: mlx-audio 0.5.8 loads the original checkpoint natively",
+    "license": "Boson Higgs TTS 3 Research and Non-Commercial + Creator Use Grant",
+    "pip": "mlx-audio==0.5.8 (native higgs_audio_v3)",
+    "venv": ".venv-higgs (python 3.12)",
+    "script": "scripts/higgs/zeroshot.py",
+    "pip_extra": "torch==2.14.1 (needed by mlx-audio to read codec tensors)"
+  },
+  "spkrec_ecapa": {
+    "hf_repo": "speechbrain/spkrec-ecapa-voxceleb",
+    "hf_revision": "0f99f2d0ebe89ac095bcc5903c4dd8f72b367286",
+    "local": "models/hf/spkrec-ecapa-voxceleb",
+    "license": "Apache-2.0",
+    "embedding_model_sha256": "0575cb64845e6b9a10db9bcb74d5ac32b326b8dc90352671d345e2ee3d0126a2",
+    "pip": "speechbrain in .venv-eval (hyperparams.yaml only; no trust_remote_code)"
+  }
+}

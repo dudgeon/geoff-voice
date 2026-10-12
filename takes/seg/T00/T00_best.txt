@@ -1,0 +1,1 @@
+Hi, I'm Geoff. I built Duo because I kept losing track of my Claude Code sessions. Every project had its own pile of terminals, folders, and notes, so I put them all in one window where I can see what's running, what's waiting on me, and pick up where I left off.

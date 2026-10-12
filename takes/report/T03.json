@@ -1,0 +1,180 @@
+{
+ "take": "T03",
+ "file": "T03.m4a",
+ "verdict": "PASS",
+ "redo_reasons": [],
+ "warnings": [
+  "source codec aac is lossy; Voice Memos should be set to Lossless"
+ ],
+ "source": {
+  "codec": "aac",
+  "sample_rate": 48000,
+  "bit_depth": null,
+  "channels": 2,
+  "duration": 65.685333
+ },
+ "duration_s": 65.62,
+ "wav_sample_rate": 48000,
+ "peak_dbfs": -5.39,
+ "clipped_samples": 0,
+ "lufs": -25.5,
+ "noise_floor_dbfs": -68.87,
+ "p10_frame_dbfs": -60.28,
+ "speech_rms_dbfs": -25.4,
+ "snr_db": 43.47,
+ "hum": null,
+ "wer": 0.0,
+ "header_heard": "",
+ "flagged_lines": [],
+ "missing_lines": [],
+ "retaken_lines": [],
+ "extra_speech": [],
+ "notes": [],
+ "lines": [
+  {
+   "text": "When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.",
+   "heard": "When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.",
+   "wer": 0.0,
+   "line": 1,
+   "start": 0.255,
+   "end": 6.24
+  },
+  {
+   "text": "The rainbow is a division of white light into many beautiful colors.",
+   "heard": "The rainbow is a division of white light into many beautiful colors.",
+   "wer": 0.0,
+   "line": 2,
+   "start": 6.24,
+   "end": 10.72
+  },
+  {
+   "text": "These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon.",
+   "heard": "These take the shape of a long round arch with its path high above and its two ends apparently beyond the horizon.",
+   "wer": 0.0,
+   "line": 3,
+   "start": 10.72,
+   "end": 18.88
+  },
+  {
+   "text": "There is, according to legend, a boiling pot of gold at one end.",
+   "heard": "There is, according to legend, a boiling pot of gold at one end.",
+   "wer": 0.0,
+   "line": 4,
+   "start": 18.88,
+   "end": 23.6
+  },
+  {
+   "text": "People look, but no one ever finds it.",
+   "heard": "People look, but no one ever finds it.",
+   "wer": 0.0,
+   "line": 5,
+   "start": 23.6,
+   "end": 26.16
+  },
+  {
+   "text": "When a man looks for something beyond his reach, his friends say he is looking for the pot of gold at the end of the rainbow.",
+   "heard": "When a man looks for something beyond his reach, his friends say he is looking for the pot of gold at the end of the rainbow.",
+   "wer": 0.0,
+   "line": 6,
+   "start": 26.16,
+   "end": 33.2
+  },
+  {
+   "text": "Last spring, my neighbor decided to build a vegetable garden.",
+   "heard": "Last spring, my neighbor decided to build a vegetable garden.",
+   "wer": 0.0,
+   "line": 7,
+   "start": 33.2,
+   "end": 37.2
+  },
+  {
+   "text": "She bought seeds, soil, and a shovel, and spent a whole Saturday digging.",
+   "heard": "She bought seeds, soil, and a shovel, and spent a whole Saturday digging.",
+   "wer": 0.0,
+   "line": 8,
+   "start": 37.2,
+   "end": 42.24
+  },
+  {
+   "text": "By June, the zucchini had taken over.",
+   "heard": "By June, the zucchini had taken over.",
+   "wer": 0.0,
+   "line": 9,
+   "start": 42.24,
+   "end": 45.28
+  },
+  {
+   "text": "By August, she was leaving bags of it on every porch on the street.",
+   "heard": "By August, she was leaving bags of it on every porch on the street.",
+   "wer": 0.0,
+   "line": 10,
+   "start": 45.28,
+   "end": 49.52
+  },
+  {
+   "text": "Nobody complained.",
+   "heard": "Nobody complained.",
+   "wer": 0.0,
+   "line": 11,
+   "start": 49.52,
+   "end": 50.72
+  },
+  {
+   "text": "Well, almost nobody.",
+   "heard": "Well, almost nobody.",
+   "wer": 0.0,
+   "line": 12,
+   "start": 50.72,
+   "end": 52.4
+  },
+  {
+   "text": "The family at the end of the block asked, very politely, whether she might try growing tomatoes next year.",
+   "heard": "The family at the end of the block asked very politely whether she might try growing tomatoes next year.",
+   "wer": 0.0,
+   "line": 13,
+   "start": 52.4,
+   "end": 59.12
+  },
+  {
+   "text": "Is it raining?",
+   "heard": "Is it raining?",
+   "wer": 0.0,
+   "line": 14,
+   "start": 59.12,
+   "end": 60.4
+  },
+  {
+   "text": "No, it's just the sprinklers.",
+   "heard": "No, it's just the sprinklers.",
+   "wer": 0.0,
+   "line": 15,
+   "start": 60.4,
+   "end": 62.56
+  },
+  {
+   "text": "Are you sure?",
+   "heard": "Are you sure?",
+   "wer": 0.0,
+   "line": 16,
+   "start": 62.56,
+   "end": 63.6
+  },
+  {
+   "text": "Pretty sure.",
+   "heard": "Pretty sure.",
+   "wer": 0.0,
+   "line": 17,
+   "start": 63.6,
+   "end": 64.4
+  },
+  {
+   "text": "Let's go anyway.",
+   "heard": "Let's go anyway.",
+   "wer": 0.0,
+   "line": 18,
+   "start": 64.4,
+   "end": 65.615
+  }
+ ],
+ "asr_words": 182
+}

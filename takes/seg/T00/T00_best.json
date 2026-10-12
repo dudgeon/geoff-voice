@@ -1,0 +1,9 @@
+{
+ "text": "Hi, I'm Geoff. I built Duo because I kept losing track of my Claude Code sessions. Every project had its own pile of terminals, folders and notes. So I put them all in one window, where I can see what's running, what's waiting on me, and pick up right where I left off.",
+ "heard": "Hi, I'm Jeff. I built Duo because I kept losing track of my Claude Code sessions. Every project had its own pile of terminals, folders, and notes, so I put them all in one window where I can see what's running, what's waiting on me, and pick up where I left off.",
+ "wer": 0.038,
+ "snr_db": 38.7,
+ "reading": 1,
+ "start": 1.5,
+ "end": 18.18
+}
