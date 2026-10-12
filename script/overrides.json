@@ -1,0 +1,7 @@
+{
+  "_note": "Per-line fixes after listening/ASR: 'text' = what Geoff actually said (train on the audio as spoken); 'drop' = unusable (stumble). Applied to takes/seg by scripts/apply_overrides.py after each check.",
+  "T01_18": {"text": "The salt breeze came from across the sea."},
+  "T01_12": {"text": "The source of a huge river is the clear spring."},
+  "T02_04": {"text": "The genie judged each wish with raised eyebrows."},
+  "T02_19": {"drop": true}
+}

@@ -1,0 +1,252 @@
+{
+ "T00": {
+  "split": "ref",
+  "lines": [
+   "Hi, I'm Geoff.",
+   "I built Duo because I kept losing track of my Claude Code sessions.",
+   "Every project had its own pile of terminals, folders and notes.",
+   "So I put them all in one window, where I can see what's running, what's waiting on me, and pick up right where I left off."
+  ]
+ },
+ "T01": {
+  "split": "train",
+  "lines": [
+   "The birch canoe slid on the smooth planks.",
+   "Glue the sheet to the dark blue background.",
+   "It's easy to tell the depth of a well.",
+   "These days a chicken leg is a rare dish.",
+   "Rice is often served in round bowls.",
+   "The juice of lemons makes fine punch.",
+   "The box was thrown beside the parked truck.",
+   "Four hours of steady work faced us.",
+   "A large size in stockings is hard to sell.",
+   "The boy was there when the sun rose.",
+   "A rod is used to catch pink salmon.",
+   "The source of the huge river is the clear spring.",
+   "Kick the ball straight and follow through.",
+   "Help the woman get back to her feet.",
+   "A pot of tea helps to pass the evening.",
+   "Smoky fires lack flame and heat.",
+   "The soft cushion broke the man's fall.",
+   "The salt breeze came across from the sea.",
+   "The girl at the booth sold fifty bonds.",
+   "The small pup gnawed a hole in the sock."
+  ]
+ },
+ "T02": {
+  "split": "train",
+  "lines": [
+   "Thursday's weather should be cooler, with a chance of thunder near the shore.",
+   "She measured the azure fabric twice, then usually cut it once.",
+   "Joy enjoyed the choir's rehearsal of the oyster song.",
+   "The genie judged each wish with a raised eyebrow.",
+   "Whether or not the weather clears, we'll leave at eight.",
+   "A thoughtful youth bathed the three wet puppies.",
+   "Vivid violet vines covered the villa's wall.",
+   "Zoe's zany zebra zigzagged through the zoo.",
+   "The quick brown fox jumps over the lazy dog.",
+   "Pack my box with five dozen liquor jugs.",
+   "Should Sean choose cheese or shellfish for lunch?",
+   "Hugh's huge hound hid behind the hedge.",
+   "The yellow yacht yawed in the yearly regatta.",
+   "Ruth's truth was rarely ruthless.",
+   "Leisure and pleasure are measured in treasure.",
+   "Wendy wondered why the wind went west.",
+   "The garage door groaned, then jammed halfway.",
+   "Ask the clerk for six crisp sheets of paper.",
+   "An honest answer often earns an hour of thanks.",
+   "Unique ideas rarely arrive on schedule."
+  ]
+ },
+ "T03": {
+  "split": "train",
+  "lines": [
+   "When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.",
+   "The rainbow is a division of white light into many beautiful colors.",
+   "These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon.",
+   "There is, according to legend, a boiling pot of gold at one end.",
+   "People look, but no one ever finds it.",
+   "When a man looks for something beyond his reach, his friends say he is looking for the pot of gold at the end of the rainbow.",
+   "Last spring, my neighbor decided to build a vegetable garden.",
+   "She bought seeds, soil, and a shovel, and spent a whole Saturday digging.",
+   "By June, the zucchini had taken over.",
+   "By August, she was leaving bags of it on every porch on the street.",
+   "Nobody complained.",
+   "Well, almost nobody.",
+   "The family at the end of the block asked, very politely, whether she might try growing tomatoes next year.",
+   "Is it raining?",
+   "No, it's just the sprinklers.",
+   "Are you sure?",
+   "Pretty sure.",
+   "Let's go anyway."
+  ]
+ },
+ "T04": {
+  "split": "train",
+  "lines": [
+   "Duo works with the Claude Code you already have installed; there's nothing new to sign up for.",
+   "Pick a folder, and Duo turns it into a project, with a short note about what it's for.",
+   "Every conversation you've had with Claude in that folder shows up right away.",
+   "You can keep several sessions going at once, and switch between them with a click.",
+   "When you come back the next morning, everything is exactly where you left it.",
+   "The bar at the top tells you which project you're in, and what it's waiting on.",
+   "If you're not sure where something is, search for it, and Duo takes you straight there.",
+   "It's a small thing, but it saves me a lot of hunting around every day."
+  ]
+ },
+ "T05": {
+  "split": "train",
+  "lines": [
+   "Every project in Duo is just a folder on your Mac.",
+   "Open one, and you'll see its files on the left, its sessions in the middle, and whatever you're reading on the right.",
+   "Duo keeps a short note for each project, called PROJECT dot M D, with its goal and its next step.",
+   "Drag a file from the tree into the chat, and Claude knows exactly which one you mean.",
+   "Markdown opens in a real editor, so you can fix a typo without leaving the conversation.",
+   "When Claude edits a document you have open, its changes are highlighted, right where you're looking.",
+   "HTML opens as a page, so a prototype looks the way it will in a browser.",
+   "PowerPoint decks and Word documents open in a tab too.",
+   "Everything stays as plain files, so the tools you already use keep working."
+  ]
+ },
+ "T06": {
+  "split": "train",
+  "lines": [
+   "Each session remembers its project, its title, and what it was doing.",
+   "Start a new one with Command N, and it opens in the right folder, every time.",
+   "When a session needs you, it moves to the Needs you column, whatever project it's in.",
+   "A permission prompt, a question, or a finished task: you'll see it there first.",
+   "Click it, answer, and get back to what you were doing.",
+   "Sessions you're finished with can be archived, and brought back whenever you need them.",
+   "Duo even keeps sessions past Claude Code's thirty-day cleanup, so your history doesn't quietly disappear.",
+   "Search finds anything you've written or discussed, across every project, by meaning as well as by words."
+  ]
+ },
+ "T07": {
+  "split": "train",
+  "lines": [
+   "That's Duo: your projects, your sessions, and your files, together in one window.",
+   "It's free, it runs on your Mac, and it works with the Claude Code you already have.",
+   "Download it from GitHub, open it, and every session you've ever run is right there.",
+   "There's a lot more to explore, so give it a try, and let me know what you think.",
+   "Thanks for watching!"
+  ]
+ },
+ "T08": {
+  "split": "train",
+  "lines": [
+   "Duo works with Claude Code, Anthropic's command-line tool.",
+   "The Claude Code CLI runs in a terminal; Duo gives it a home.",
+   "Write the PRD first, then ask Claude to turn it into a plan.",
+   "Remote Control lets you check on a session from your phone.",
+   "Duo two is the command-line tool that lets Claude drive Duo.",
+   "Run duo two status to see what Duo is showing.",
+   "Open the API spec, the README, and the CHANGELOG side by side.",
+   "Press Command K to search, and Command N for a new session.",
+   "The file is called prd dash vee two dot M D.",
+   "Sonnet, Opus, and Haiku are Claude models; pick one with slash model.",
+   "Type slash, then the skill's name, and press Return.",
+   "Duo shows Markdown, HTML, JSON, YAML, and plain text.",
+   "A pull request on GitHub, a ticket in Linear, a page in Notion.",
+   "The MCP server connects Claude to your tools.",
+   "Use Git to commit, branch, and merge; the main branch is the trunk."
+  ]
+ },
+ "T09": {
+  "split": "train",
+  "lines": [
+   "Duo is a native Mac app, built in Swift, and it runs on macOS.",
+   "It's open source, and the releases are on GitHub.",
+   "Each project has a PROJECT dot M D, and a CLAUDE dot M D for Claude's own notes.",
+   "The session's transcript is a JSONL file, one line per turn.",
+   "The left pane, the middle pane, and the right pane.",
+   "Terminal mode, chat mode, and the Needs you queue.",
+   "Archive Session, or Delete Session, from the right-click menu.",
+   "Claude ran three tool calls: Read, Edit, and Bash.",
+   "Paste a screenshot, and you'll see a preview before you send it.",
+   "The UI updates in real time, over a local socket.",
+   "Version zero point two point eight shipped on October eight.",
+   "It took twelve minutes, forty-five seconds, and about thirty thousand tokens.",
+   "Settings, Projects, Sessions, Documents, and Search.",
+   "Check the console, the logs, and the URL in the address bar.",
+   "Shelf-scan, checkout-redesign, refunds-api-spec, and onboarding-v3 are sample projects."
+  ]
+ },
+ "T10": {
+  "split": "train",
+  "lines": [
+   "Okay, so here's the thing I wanted to show you.",
+   "You know how I always have about fifteen terminal windows open?",
+   "Yeah.",
+   "That stopped working for me a while ago.",
+   "So I built this.",
+   "It's called Duo.",
+   "Every project gets its own space, and every session I've ever run with Claude is in there.",
+   "See this column on the right?",
+   "Those are the ones waiting on me.",
+   "This one's asking for permission to run the tests.",
+   "This one has a question about the database.",
+   "And this one's just done.",
+   "I click it, I read what it did, and I move on.",
+   "Honestly, it's the first time in months I haven't lost track of something."
+  ]
+ },
+ "T11": {
+  "split": "train",
+  "lines": [
+   "Have you tried it yet?",
+   "Wait, which folder did you open that in?",
+   "Do you want the terminal, or would you rather use chat?",
+   "Why does it keep asking for permission?",
+   "Really? That's it? That was easy.",
+   "Oh, nice. I didn't know it could do that.",
+   "Hmm. Let me think about that for a second.",
+   "You'll need three things: a Mac, Claude Code, and about two minutes.",
+   "First, open the project. Then, start a session. Finally, ask Claude for what you want.",
+   "It's not magic. It's just well organized.",
+   "Red, orange, yellow, green, blue, indigo, violet.",
+   "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.",
+   "One, two, three, four, five, six, seven, eight, nine, ten.",
+   "Eleven, twenty, thirty-three, a hundred, a thousand, a million.",
+   "It's ten fifteen in the morning on the twelfth of October."
+  ]
+ },
+ "T12": {
+  "split": "train",
+  "lines": [
+   "A lot of people ask me why I didn't just use an editor with a terminal built in.",
+   "The short answer is that Claude Code isn't a tool you open for five minutes.",
+   "It's more like a colleague who works on several things at once.",
+   "And when you work that way, the hard part isn't the typing.",
+   "It's keeping track.",
+   "Which session was fixing the login bug?",
+   "Which one was writing the release notes?",
+   "Did the one in the other project ever finish?",
+   "Duo answers those questions at a glance.",
+   "It doesn't replace Claude Code.",
+   "It just gives it a place to live, and gives you a way to see everything it's doing."
+  ]
+ },
+ "H1": {
+  "split": "heldout",
+  "lines": [
+   "Here's a project I've been working on for a few weeks.",
+   "On the left are its files, and the sessions I've run in it are in the middle.",
+   "This one finished overnight, so it's waiting for me to take a look.",
+   "I'll open its notes on the right and read what it changed.",
+   "Everything looks good, so I'll archive the session and move on to the next one.",
+   "If I need it again later, it's one click away in the archive."
+  ]
+ },
+ "H2": {
+  "split": "heldout",
+  "lines": [
+   "Let's start a new session in the checkout-redesign project.",
+   "Claude reads the PRD, asks two quick questions, and gets to work.",
+   "While it runs, I can switch to another project without losing my place.",
+   "When it's done, the session lands in Needs you, with a short summary of what changed.",
+   "I open the edited file on the right, and every change is highlighted.",
+   "If something looks wrong, I just say so in the chat, and Claude fixes it.",
+   "That's the whole loop: ask, check, and keep going."
+  ]
+ }
+}

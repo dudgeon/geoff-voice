@@ -1,0 +1,4 @@
+[transformers] You are using a model of type `fish_qwen3_omni` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+01: 5.06s audio in 7.7s (RTF 1.52)
+02: 5.15s audio in 8.1s (RTF 1.57)
+03: 5.43s audio in 8.0s (RTF 1.47)

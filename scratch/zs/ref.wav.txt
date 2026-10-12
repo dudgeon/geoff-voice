@@ -1,0 +1,1 @@
+Duo keeps every Claude session in one place, so I can see which ones are working and which are waiting for me, and jump straight back into any of them.

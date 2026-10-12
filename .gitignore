@@ -1,0 +1,11 @@
+.gpu.lock/
+.venv*/
+.venv/
+*.m4a
+*.safetensors
+*.wav
+data/
+eval/
+models/
+runs/
+takes/

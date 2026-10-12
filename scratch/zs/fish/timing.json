@@ -1,0 +1,30 @@
+{
+  "model": "fish-s2-pro-mlx-4bit",
+  "load_s": 5.12,
+  "seed": 0,
+  "lines": [
+    {
+      "n": 1,
+      "text": "Welcome to Duo, a Mac app that organizes your Claude Code sessions into projects.",
+      "audio_s": 5.06,
+      "synth_s": 7.67,
+      "rtf": 1.516
+    },
+    {
+      "n": 2,
+      "text": "Every session keeps its own terminal, so nothing you were working on gets lost when you switch.",
+      "audio_s": 5.15,
+      "synth_s": 8.1,
+      "rtf": 1.57
+    },
+    {
+      "n": 3,
+      "text": "Press command K to search across all of your projects, then open the result in a new tab.",
+      "audio_s": 5.43,
+      "synth_s": 7.97,
+      "rtf": 1.467
+    }
+  ],
+  "peak_mlx_gb": 9.53,
+  "maxrss_gb": 2.95
+}
