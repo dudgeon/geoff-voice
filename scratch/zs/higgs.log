@@ -1,5 +1,0 @@
-/Users/geoff/repos/duo-voice/.venv-higgs/lib/python3.12/site-packages/mlx_audio/codec/models/higgs_audio/higgs_audio.py:41: RuntimeWarning: invalid value encountered in divide
-  kernel = np.where(t_pi == 0, 1.0, np.sin(t_pi) / t_pi)
-01: 5.32s audio in 8.8s (RTF 1.65)
-02: 5.44s audio in 8.0s (RTF 1.46)
-03: 5.84s audio in 8.5s (RTF 1.45)
