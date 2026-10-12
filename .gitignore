@@ -9,3 +9,4 @@ eval/
 models/
 runs/
 takes/
+__pycache__/
