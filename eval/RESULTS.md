@@ -21,3 +21,5 @@ Data: T01–T03, 56–57 clips, 3.4 min. SIM = ECAPA cosine to the centroid of G
 - Qwen SFT: output runs on past EOS / garbles (e.g. 18 s for 8 words); unusable as trained (training or mlx load bug).
 - F5 SFT: lines rushed and truncated (constant 4.9 words/s), likely the duration estimate from the ref text; unusable as run.
 - VoxCPM2 LoRA at batch 2 x accum 8 swapped (28 GB, 46 s/step); batch 1 x accum 4 at 17.5 GB ran at 7 s/step.
+
+**Decision (2026-10-12, DL-173):** Geoff locked in VoxCPM2 + LoRA step 100 for the video. Keep runs/voxcpm-lora1/ckpt/step_0000100. A retrain follows when he records more takes.
