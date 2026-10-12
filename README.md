@@ -64,8 +64,67 @@ export GEOFF_VOICE_DIR=~/repos/geoff-voice
 
 - It prints progress on stderr and exits non-zero with a one-line reason if the voice, the base model or the reference clip is missing; `bin/speak` works from any directory and through a symlink.
 - From Python or Node, spawn it and read `timing.json`. Nothing needs importing, and the venv is the repo's own.
-- The GPU is shared: if other jobs use it, take their lock around the call. `tools/` and `train/` honour `$GPU_LOCK` (a lock directory, `mkdir` to take it); `bin/speak` leaves locking to the caller.
+- The GPU is shared: if other jobs use it, take their lock around the call (see "The GPU lock" below).
 - **Public repos must not contain the voice**, not the audio or weights nor the reference clip or voiced lines. Never add this repo as a submodule of a public repo: a public clone or CI cannot fetch it. Duo's video build reads `GEOFF_VOICE_DIR` (see `video/README.md` there).
+
+## Narrate a video from another project
+
+For an agent building a video (or any narration) in a project that is not Duo. Nothing here depends on Duo.
+
+**1. Check you have access.** The repo is private and so is the voice; if you can't read it, you don't use it.
+
+```sh
+gh repo view dudgeon/geoff-voice --json visibility,viewerPermission   # exits 0 and prints PRIVATE + your permission if you may
+```
+
+If it fails (not found, no login), don't ask for the weights or look for copies: narrate with your project's own house voice (any open TTS you are licensed to use) and say so.
+
+**2. Clone and set up**, once per Mac:
+
+```sh
+gh repo clone dudgeon/geoff-voice ~/repos/geoff-voice
+~/repos/geoff-voice/setup.sh          # ~10 min the first time: venv + 4.6 GB base model, checked; instant afterwards
+```
+
+It is set up when `~/repos/geoff-voice/.venv/bin/python` exists and `${GEOFF_VOICE_MODELS:-~/Library/Caches/geoff-voice/models}/VoxCPM2/.geoff-voice-revision` exists. Apple silicon only; a Mac without it can't speak (see Requirements).
+
+**3. Point your pipeline at it, from outside your repo.** Your repo gets no path to Geoff's checkout and none of his files. Resolve the checkout in this order and fail loudly if it isn't there; never fall back to another narrator silently, because a different voice changes every line's length and so the whole cut:
+
+1. `GEOFF_VOICE_DIR` (environment), else
+2. a machine-local card, a small JSON file kept outside your repo (for example `~/Library/Caches/<your-project>/geoff-voice.json`): `{"root": "/Users/<you>/repos/geoff-voice", "voice": "voices/geoff-voxcpm2"}`, plus your project's own choices if any: `"seed"`, `"tempo"`, `"said"`.
+
+The voice itself is the folder `voices/<name>/` (its `voice.json` names the reference clip and text, the LoRA and the base model; all paths relative to the folder). Use the newest version unless your project pins one (`CHANGELOG.md` lists them).
+
+**4. Speak.** Write the lines as a JSON list, one object per line, and run `bin/speak`:
+
+```json
+[{"id": "S1-1", "text": "Here's a project I've been working on."}, {"id": "S1-2", "text": "It finished overnight."}]
+```
+
+```sh
+"$GEOFF_VOICE_DIR/bin/speak" --lines lines.json --out build/voice --seed 12 [--tempo 1.1] [--said '{"Markdown":"Mark-down"}']
+```
+
+Output: `build/voice/S1-1.wav` … (48 kHz mono) and `build/voice/timing.json` (duration, synthesis time per line; `lora`, `seed`, `tempo`, `voice_version` used). Ids may be omitted (`["a","b"]` gets `L01`, `L02`). Flags are listed under "Speak"; the ones a pipeline uses are `--lines`, `--out`, `--seed`, `--tempo` and `--said`, and `--ref-wav`/`--ref-text`/`--lora` only to run a copy of the voice kept elsewhere. `--said` spells a word the way the voice should say it ("Mark-down" for "Markdown"); it is yours to set per project and is never part of the voice. Say numbers, units and symbols in words if you hear them misread.
+
+**5. Check and cache; seeds are deterministic but positional.** The model can rush a line, drop a word or misread a name, so transcribe each WAV with an ASR model and compare with the text you meant (`tools/check_take.py`'s `norm` and the scorer's WER are examples; Duo's build uses Parakeet). Re-voice a line that fails with the next seed.
+- Line *i* of a call is seeded `--seed + i`, so the same voice, the same list and the same seed give the **same audio, bit for bit** (checked against the Duo film's cached lines on 2026-10-12). Line *i* alone is not the same as line *i* inside a longer list: its seed differs.
+- So cache the WAVs you accept, keyed by what makes them (the text as said, the seed, the line's position when it was voiced, and the sha256 of `voices/<name>/lora_weights.safetensors`, `reference.wav`, `reference.txt` and `geoff_voice/speak.py`), never by file paths: moving the checkout must not re-voice the film. Voice only the lines whose key is new, in one call (a call loads the model, ~10 s, and runs ~1.4× real time).
+- Retraining or a new voice version changes the LoRA's sha, and so every key, by design.
+
+**6. The GPU lock** (optional). Heavy jobs share one Mac's GPU. If your environment has a lock, put its directory in `$GPU_LOCK` and run your voicing under it: `GPU_LOCK=<dir> bin/with-gpu-lock <your name> bin/speak …`. The protocol is a `mkdir` mutex whose directory holds `owner` (`"<name> <pid>"`); a live owner is waited for and a dead one is cleared. With `GPU_LOCK` unset, `with-gpu-lock` just runs the command. `bin/speak` itself never locks (the caller may already hold the lock for a longer job). Don't remove a lock someone else holds.
+
+**7. What not to do.** Don't commit the WAVs you voiced with it to a public repo if the project is public and he hasn't said that's fine for this video (voiced lines are his voice); never copy `voices/` out of the checkout; never push to `dudgeon/geoff-voice` unless asked.
+
+## The GPU lock
+
+**On a machine shared with other projects, set `GPU_LOCK` to that machine's shared lock** (on the Mac mini: `/Users/geoff/repos/duo-voice/.gpu.lock`), in your shell profile or per command. Without it, `check_take` and `run_lora.sh` lock `.gpu.lock` inside this repo, which no other project looks at, so they can run on top of someone else's render.
+
+`bin/with-gpu-lock <name> <command…>` implements the convention in step 6. `tools/check_take.py` (while its ASR model runs) and `train/run_lora.sh` (for the whole run) take the lock named by `$GPU_LOCK` (default `.gpu.lock` in this repo) themselves; `bin/speak` and `eval/score.py` do not, so wrap them.
+
+## Same voice
+
+After moving this repo, re-cloning it, or changing the setup, check the voice is unchanged: speak the same lines with the same seed from both and `cmp` the WAVs (`cmp a/L01.wav b/L01.wav`). Identical files are the proof; if not, score both with `eval/score.py` (speaker similarity and ASR) and compare with `eval/RESULTS.md`.
 
 ## Train a new version
 

@@ -1,0 +1,31 @@
+#!/bin/bash
+# Run a command under a shared GPU lock, if one is configured: bin/with-gpu-lock <your name> <command...>
+# Several projects share one Mac's GPU. The convention: $GPU_LOCK names a lock directory; `mkdir` takes it, and it holds a file
+# `owner` ("<name> <pid>"). A live owner is waited for; an owner whose pid is gone is cleared. With GPU_LOCK unset this just
+# runs the command. bin/speak never takes the lock itself (the caller may already hold it): wrap it, or the whole job, with this.
+#   GPU_LOCK=~/.gpu.lock bin/with-gpu-lock my-video bin/speak --lines lines.json --out out/
+set -u
+name="${1:?usage: bin/with-gpu-lock <your name> <command...>}"; shift
+[ $# -gt 0 ] || { echo "with-gpu-lock: no command" >&2; exit 2; }
+lock="${GPU_LOCK:-}"
+if [ -z "$lock" ]; then exec "$@"; fi
+said=""
+while ! mkdir "$lock" 2>/dev/null; do
+  owner=$(cat "$lock/owner" 2>/dev/null || true)
+  pid=${owner##* }
+  if [[ "$pid" =~ ^[0-9]+$ ]] && ! kill -0 "$pid" 2>/dev/null; then
+    echo "with-gpu-lock: clearing a stale lock (owner \"$owner\" is gone)" >&2
+    rm -f "$lock/owner"; rmdir "$lock" 2>/dev/null
+    continue
+  fi
+  if [ "$said" != "$owner" ]; then echo "with-gpu-lock: waiting for ${owner:-an owner that has not written its name yet}" >&2; said="$owner"; fi
+  sleep 15
+done
+echo "$name $$" > "$lock/owner"
+release() { rm -f "$lock/owner"; rmdir "$lock" 2>/dev/null; }
+trap release EXIT
+"$@" &
+child=$!
+trap 'kill -TERM "$child" 2>/dev/null' TERM INT
+while :; do wait "$child"; status=$?; kill -0 "$child" 2>/dev/null || break; done
+exit "$status"

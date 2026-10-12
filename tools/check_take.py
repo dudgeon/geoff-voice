@@ -135,11 +135,12 @@ def transcribe(wav):
     while True:
         try: LOCK.mkdir(); break
         except FileExistsError: time.sleep(10)
+    (LOCK / "owner").write_text(f"geoff-voice check_take {os.getpid()}\n")   # the shared lock's convention: "<name> <pid>"
     try:
         from parakeet_mlx import from_pretrained
         res = from_pretrained(str(MODEL)).transcribe(wav, chunk_duration=120.0, overlap_duration=10.0)
     finally:
-        try: LOCK.rmdir()
+        try: (LOCK / "owner").unlink(missing_ok=True); LOCK.rmdir()
         except OSError: pass
     words = []
     for s in res.sentences:
