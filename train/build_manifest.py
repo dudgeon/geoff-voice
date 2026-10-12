@@ -9,7 +9,7 @@ import argparse, hashlib, json
 from pathlib import Path
 import soundfile as sf
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 
 def main():
     ap = argparse.ArgumentParser()
