@@ -132,6 +132,10 @@ LOCK = Path(os.environ.get("GPU_LOCK", ROOT / ".gpu.lock"))   # one MPS/MLX job 
 
 def transcribe(wav):
     import time
+    if os.environ.get("GPU_LOCK_HELD") == "1":   # the caller already holds the lock (e.g. a shared hold from the Mac's lock script)
+        from parakeet_mlx import from_pretrained
+        res = from_pretrained(str(MODEL)).transcribe(wav, chunk_duration=120.0, overlap_duration=10.0)
+        return words_of(res)
     while True:
         try: LOCK.mkdir(); break
         except FileExistsError: time.sleep(10)
@@ -142,6 +146,9 @@ def transcribe(wav):
     finally:
         try: (LOCK / "owner").unlink(missing_ok=True); LOCK.rmdir()
         except OSError: pass
+    return words_of(res)
+
+def words_of(res):
     words = []
     for s in res.sentences:
         for tk in s.tokens:

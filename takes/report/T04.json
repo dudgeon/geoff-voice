@@ -1,0 +1,100 @@
+{
+ "take": "T04",
+ "file": "T04.m4a",
+ "verdict": "PASS",
+ "redo_reasons": [],
+ "warnings": [
+  "source codec aac is lossy; Voice Memos should be set to Lossless"
+ ],
+ "source": {
+  "codec": "aac",
+  "sample_rate": 48000,
+  "bit_depth": null,
+  "channels": 2,
+  "duration": 45.461333
+ },
+ "duration_s": 45.4,
+ "wav_sample_rate": 48000,
+ "peak_dbfs": -10.83,
+ "clipped_samples": 0,
+ "lufs": -29.9,
+ "noise_floor_dbfs": -76.01,
+ "p10_frame_dbfs": -73.84,
+ "speech_rms_dbfs": -30.49,
+ "snr_db": 45.52,
+ "hum": null,
+ "wer": 0.0,
+ "header_heard": "take four",
+ "flagged_lines": [],
+ "missing_lines": [],
+ "retaken_lines": [],
+ "extra_speech": [],
+ "notes": [],
+ "lines": [
+  {
+   "text": "Duo works with the Claude Code you already have installed; there's nothing new to sign up for.",
+   "heard": "Duo works with the Claude code you already have installed. There's nothing new to sign up for.",
+   "wer": 0.0,
+   "line": 1,
+   "start": 4.645,
+   "end": 10.08
+  },
+  {
+   "text": "Pick a folder, and Duo turns it into a project, with a short note about what it's for.",
+   "heard": "Pick a folder and Duo turns it into a project with a short note about what it's for.",
+   "wer": 0.0,
+   "line": 2,
+   "start": 10.08,
+   "end": 15.52
+  },
+  {
+   "text": "Every conversation you've had with Claude in that folder shows up right away.",
+   "heard": "Every conversation you've had with Claude in that folder shows up right away.",
+   "wer": 0.0,
+   "line": 3,
+   "start": 15.52,
+   "end": 19.92
+  },
+  {
+   "text": "You can keep several sessions going at once, and switch between them with a click.",
+   "heard": "You can keep several sessions going at once and switch between them with a click.",
+   "wer": 0.0,
+   "line": 4,
+   "start": 19.92,
+   "end": 24.8
+  },
+  {
+   "text": "When you come back the next morning, everything is exactly where you left it.",
+   "heard": "When you come back the next morning, everything is exactly where you left it.",
+   "wer": 0.0,
+   "line": 5,
+   "start": 24.8,
+   "end": 29.36
+  },
+  {
+   "text": "The bar at the top tells you which project you're in, and what it's waiting on.",
+   "heard": "The bar at the top tells you which project you're in and what it's waiting on.",
+   "wer": 0.0,
+   "line": 6,
+   "start": 29.36,
+   "end": 34.64
+  },
+  {
+   "text": "If you're not sure where something is, search for it, and Duo takes you straight there.",
+   "heard": "If you're not sure where something is, search for it and Duo takes you straight there.",
+   "wer": 0.0,
+   "line": 7,
+   "start": 34.64,
+   "end": 39.84
+  },
+  {
+   "text": "It's a small thing, but it saves me a lot of hunting around every day.",
+   "heard": "It's a small thing, but it saves me a lot of hunting around every day.",
+   "wer": 0.0,
+   "line": 8,
+   "start": 39.84,
+   "end": 44.19
+  }
+ ],
+ "asr_words": 126
+}

@@ -1,0 +1,159 @@
+{
+ "take": "T08",
+ "file": "T08.m4a",
+ "verdict": "REDO LINES (9, 12)",
+ "redo_reasons": [],
+ "warnings": [
+  "source codec aac is lossy; Voice Memos should be set to Lossless"
+ ],
+ "source": {
+  "codec": "aac",
+  "sample_rate": 48000,
+  "bit_depth": null,
+  "channels": 2,
+  "duration": 85.909333
+ },
+ "duration_s": 85.85,
+ "wav_sample_rate": 48000,
+ "peak_dbfs": -4.8,
+ "clipped_samples": 0,
+ "lufs": -29.2,
+ "noise_floor_dbfs": -76.4,
+ "p10_frame_dbfs": -71.52,
+ "speech_rms_dbfs": -30.32,
+ "snr_db": 46.07,
+ "hum": null,
+ "wer": 0.03,
+ "header_heard": "take eight",
+ "flagged_lines": [
+  9,
+  12
+ ],
+ "missing_lines": [],
+ "retaken_lines": [],
+ "extra_speech": [],
+ "notes": [],
+ "lines": [
+  {
+   "text": "Duo works with Claude Code, Anthropic's command-line tool.",
+   "heard": "Duo works with Claude Code, Anthropic's command line tool.",
+   "wer": 0.0,
+   "line": 1,
+   "start": 5.31,
+   "end": 9.44
+  },
+  {
+   "text": "The Claude Code CLI runs in a terminal; Duo gives it a home.",
+   "heard": "The Cloud Code CLI runs in a terminal. Duo gives it a home.",
+   "wer": 0.077,
+   "line": 2,
+   "start": 9.44,
+   "end": 13.92
+  },
+  {
+   "text": "Write the PRD first, then ask Claude to turn it into a plan.",
+   "heard": "Write the PRD first, then ask Claude to turn it into a plan.",
+   "wer": 0.0,
+   "line": 3,
+   "start": 13.92,
+   "end": 18.74
+  },
+  {
+   "text": "Remote Control lets you check on a session from your phone.",
+   "heard": "Remote control lets you check on a session from your phone.",
+   "wer": 0.0,
+   "line": 4,
+   "start": 19.44,
+   "end": 23.135
+  },
+  {
+   "text": "Duo two is the command-line tool that lets Claude drive Duo.",
+   "heard": "Duo2 is the command line tool that lets Claude drive Duo.",
+   "wer": 0.0,
+   "line": 5,
+   "start": 24.01,
+   "end": 29.04
+  },
+  {
+   "text": "Run duo two status to see what Duo is showing.",
+   "heard": "Run Duo2 status to see what duo is showing.",
+   "wer": 0.0,
+   "line": 6,
+   "start": 29.04,
+   "end": 33.92
+  },
+  {
+   "text": "Open the API spec, the README, and the CHANGELOG side by side.",
+   "heard": "Open the API spec, the README, and the changelog side by side.",
+   "wer": 0.0,
+   "line": 7,
+   "start": 33.92,
+   "end": 39.84
+  },
+  {
+   "text": "Press Command K to search, and Command N for a new session.",
+   "heard": "Press Command-K to search and Command N for a new session.",
+   "wer": 0.0,
+   "line": 8,
+   "start": 39.84,
+   "end": 44.88
+  },
+  {
+   "text": "The file is called prd dash vee two dot M D.",
+   "heard": "The file is called Prd-V2.md.",
+   "wer": 0.2,
+   "line": 9,
+   "start": 44.88,
+   "end": 50.64
+  },
+  {
+   "text": "Sonnet, Opus, and Haiku are Claude models; pick one with slash model.",
+   "heard": "Sonnet, Opus, and Haiku are Claude models. Pick one with slash model.",
+   "wer": 0.0,
+   "line": 10,
+   "start": 50.64,
+   "end": 57.92
+  },
+  {
+   "text": "Type slash, then the skill's name, and press Return.",
+   "heard": "Type slash, then the skills name, and press return.",
+   "wer": 0.0,
+   "line": 11,
+   "start": 57.92,
+   "end": 62.4
+  },
+  {
+   "text": "Duo shows Markdown, HTML, JSON, YAML, and plain text.",
+   "heard": "Duo shows markdown HTML, JSON, YAML, and",
+   "wer": 0.222,
+   "line": 12,
+   "start": 62.4,
+   "end": 66.88
+  },
+  {
+   "text": "A pull request on GitHub, a ticket in Linear, a page in Notion.",
+   "heard": "A pull request on GitHub, a ticket in linear, a page in Notion.",
+   "wer": 0.0,
+   "line": 13,
+   "start": 68.755,
+   "end": 74.24
+  },
+  {
+   "text": "The MCP server connects Claude to your tools.",
+   "heard": "The MCP server connects Claude to your tools.",
+   "wer": 0.0,
+   "line": 14,
+   "start": 74.24,
+   "end": 78.4
+  },
+  {
+   "text": "Use Git to commit, branch, and merge; the main branch is the trunk.",
+   "heard": "Use Git to commit, branch, and merge. The main branch is the trunk.",
+   "wer": 0.0,
+   "line": 15,
+   "start": 78.4,
+   "end": 85.78
+  }
+ ],
+ "asr_words": 159
+}

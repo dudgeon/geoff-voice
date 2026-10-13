@@ -1,0 +1,9 @@
+{
+ "text": "The session's transcript is a JSONL file, one line per turn.",
+ "heard": "The session's transcript is a JSON L file, one line per turn.",
+ "wer": 0.182,
+ "start": 20.24,
+ "end": 25.84,
+ "flag": false,
+ "override": true
+}

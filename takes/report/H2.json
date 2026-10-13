@@ -1,0 +1,97 @@
+{
+ "take": "H2",
+ "file": "H2.m4a",
+ "verdict": "PASS",
+ "redo_reasons": [],
+ "warnings": [
+  "source codec aac is lossy; Voice Memos should be set to Lossless"
+ ],
+ "source": {
+  "codec": "aac",
+  "sample_rate": 48000,
+  "bit_depth": null,
+  "channels": 2,
+  "duration": 40.597333
+ },
+ "duration_s": 40.53,
+ "wav_sample_rate": 48000,
+ "peak_dbfs": -7.98,
+ "clipped_samples": 0,
+ "lufs": -30.1,
+ "noise_floor_dbfs": -75.92,
+ "p10_frame_dbfs": -74.4,
+ "speech_rms_dbfs": -30.72,
+ "snr_db": 45.2,
+ "hum": null,
+ "wer": 0.0,
+ "header_heard": "",
+ "flagged_lines": [],
+ "missing_lines": [],
+ "retaken_lines": [],
+ "extra_speech": [
+  {
+   "at": 2.6,
+   "text": "Take H2."
+  }
+ ],
+ "notes": [],
+ "lines": [
+  {
+   "text": "Let's start a new session in the checkout-redesign project.",
+   "heard": "Let's start a new session in the Checkout Redesign project.",
+   "wer": 0.0,
+   "line": 1,
+   "start": 5.44,
+   "end": 9.6
+  },
+  {
+   "text": "Claude reads the PRD, asks two quick questions, and gets to work.",
+   "heard": "Claude reads the PRD, asks two quick questions, and gets to work.",
+   "wer": 0.0,
+   "line": 2,
+   "start": 9.6,
+   "end": 15.28
+  },
+  {
+   "text": "While it runs, I can switch to another project without losing my place.",
+   "heard": "While it runs, I can switch to another project without losing my place.",
+   "wer": 0.0,
+   "line": 3,
+   "start": 15.28,
+   "end": 19.84
+  },
+  {
+   "text": "When it's done, the session lands in Needs you, with a short summary of what changed.",
+   "heard": "When it's done, the session lands in Needs You with a short summary of what changed.",
+   "wer": 0.0,
+   "line": 4,
+   "start": 19.84,
+   "end": 25.52
+  },
+  {
+   "text": "I open the edited file on the right, and every change is highlighted.",
+   "heard": "I open the edited file on the right and every change is highlighted.",
+   "wer": 0.0,
+   "line": 5,
+   "start": 25.52,
+   "end": 29.92
+  },
+  {
+   "text": "If something looks wrong, I just say so in the chat, and Claude fixes it.",
+   "heard": "If something looks wrong, I just say so in the chat and Claude fixes it.",
+   "wer": 0.0,
+   "line": 6,
+   "start": 29.92,
+   "end": 34.56
+  },
+  {
+   "text": "That's the whole loop: ask, check, and keep going.",
+   "heard": "That's the whole loop. Ask, check, and keep going.",
+   "wer": 0.0,
+   "line": 7,
+   "start": 34.56,
+   "end": 38.685
+  }
+ ],
+ "asr_words": 90
+}

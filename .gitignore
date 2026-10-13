@@ -16,3 +16,6 @@ eval/index.html
 takes/wav/
 # Training state is large and not needed to speak: only a packaged voice folder (train/package_voice.py) is kept
 optimizer.pth
+# The take watcher's own log and state (file names as they landed)
+takes/report/watch.log
+takes/report/seen.txt

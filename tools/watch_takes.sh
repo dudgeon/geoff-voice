@@ -2,6 +2,10 @@
 # Poll the iCloud takes folder every 20 s; run check_take.py on each new/changed, fully-downloaded,
 # size-stable audio file. Reports go to takes/report/watch.log; seen files in takes/report/seen.txt.
 cd "$(dirname "$0")/.." || exit 1
+export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"   # ffmpeg (Homebrew), also when started from a bare shell
+# Checking is light (Parakeet ASR), so on a shared Mac take a *shared* hold: set GPU_LOCK_RUN to a command prefix that runs
+# its arguments under one, e.g. GPU_LOCK_RUN="<lock script> --shared geoff-voice-check". The check then skips its own lock.
+RUN=(); [ -n "${GPU_LOCK_RUN:-}" ] && read -r -a RUN <<< "$GPU_LOCK_RUN env GPU_LOCK_HELD=1"
 DIR="${TAKES_INBOX:-$HOME/Library/Mobile Documents/com~apple~CloudDocs/duo-voice-takes}"   # the iCloud folder the Voice Memos are shared to
 REP=takes/report; mkdir -p "$REP"; SEEN=$REP/seen.txt; LOG=$REP/watch.log; touch "$SEEN"
 PREV=$(mktemp); CUR=$(mktemp); trap 'rm -f "$PREV" "$CUR"' EXIT
@@ -19,7 +23,7 @@ while true; do
     grep -qxF "$s" "$SEEN" && continue            # already processed
     grep -qxF "$s" "$PREV" || continue            # size/mtime must be unchanged for 2 polls
     echo "$s" >> "$SEEN"
-    { echo "---- $(date '+%F %T') $f"; .venv-eval/bin/python -I tools/check_take.py "$f" 2>&1 | grep -v -i "userwarning\|warnings.warn"; } | tee -a "$LOG"
+    { echo "---- $(date '+%F %T') $f"; ${RUN[@]+"${RUN[@]}"} .venv-eval/bin/python -I tools/check_take.py "$f" 2>&1 | grep -v -i "userwarning\|warnings.warn"; } | tee -a "$LOG"
   done
   cp "$CUR" "$PREV"; sleep 20
 done

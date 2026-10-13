@@ -1,0 +1,7 @@
+{
+ "text": "Claude ran three tool calls: Read, Edit, and Bash.",
+ "heard": "Claude ran three tool calls, read, edit, and bash.",
+ "wer": 0.0,
+ "start": 38.8,
+ "end": 43.44
+}

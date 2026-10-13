@@ -1,0 +1,75 @@
+{
+ "take": "T07",
+ "file": "T07.m4a",
+ "verdict": "REDO LINES (5)",
+ "redo_reasons": [],
+ "warnings": [
+  "source codec aac is lossy; Voice Memos should be set to Lossless"
+ ],
+ "source": {
+  "codec": "aac",
+  "sample_rate": 48000,
+  "bit_depth": null,
+  "channels": 2,
+  "duration": 27.114667
+ },
+ "duration_s": 27.05,
+ "wav_sample_rate": 48000,
+ "peak_dbfs": -12.64,
+ "clipped_samples": 0,
+ "lufs": -31.7,
+ "noise_floor_dbfs": -74.78,
+ "p10_frame_dbfs": -74.0,
+ "speech_rms_dbfs": -31.97,
+ "snr_db": 42.8,
+ "hum": null,
+ "wer": 0.061,
+ "header_heard": "take seven",
+ "flagged_lines": [],
+ "missing_lines": [
+  5
+ ],
+ "retaken_lines": [],
+ "extra_speech": [],
+ "notes": [],
+ "lines": [
+  {
+   "text": "That's Duo: your projects, your sessions, and your files, together in one window.",
+   "heard": "That's Duo. Your projects, your sessions, and your files together in one window.",
+   "wer": 0.0,
+   "line": 1,
+   "start": 4.64,
+   "end": 9.84
+  },
+  {
+   "text": "It's free, it runs on your Mac, and it works with the Claude Code you already have.",
+   "heard": "It's free, it runs on your Mac, and it works with the clawed code you already have.",
+   "wer": 0.059,
+   "line": 2,
+   "start": 9.84,
+   "end": 14.8
+  },
+  {
+   "text": "Download it from GitHub, open it, and every session you've ever run is right there.",
+   "heard": "Download it from GitHub, open it, and every session you've ever run is right there.",
+   "wer": 0.0,
+   "line": 3,
+   "start": 14.8,
+   "end": 19.68
+  },
+  {
+   "text": "There's a lot more to explore, so give it a try, and let me know what you think.",
+   "heard": "There's a lot more to explore, so give it a try and let me know what you think.",
+   "wer": 0.0,
+   "line": 4,
+   "start": 19.68,
+   "end": 23.9
+  },
+  {
+   "line": 5,
+   "text": "Thanks for watching!",
+   "missing": true
+  }
+ ],
+ "asr_words": 65
+}

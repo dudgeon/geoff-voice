@@ -1,7 +1,36 @@
 {
-  "_note": "Per-line fixes after listening/ASR: 'text' = what Geoff actually said (train on the audio as spoken); 'drop' = unusable (stumble). Applied to takes/seg by scripts/apply_overrides.py after each check.",
-  "T01_18": {"text": "The salt breeze came from across the sea."},
-  "T01_12": {"text": "The source of a huge river is the clear spring."},
-  "T02_04": {"text": "The genie judged each wish with raised eyebrows."},
-  "T02_19": {"drop": true}
+ "_note": "Per-line fixes after listening/ASR: 'text' = what Geoff actually said (train on the audio as spoken); 'drop' = unusable (stumble). Applied to takes/seg by scripts/apply_overrides.py after each check.",
+ "T01_18": {
+  "text": "The salt breeze came from across the sea."
+ },
+ "T01_12": {
+  "text": "The source of a huge river is the clear spring."
+ },
+ "T02_04": {
+  "text": "The genie judged each wish with raised eyebrows."
+ },
+ "T02_19": {
+  "drop": true
+ },
+ "T08_12": {
+  "drop": true
+ },
+ "T10_02": {
+  "text": "You know how I always have about fifteen terminals open?"
+ },
+ "T08_09": {
+  "text": "The file is called prd dash vee two dot M D."
+ },
+ "T09_04": {
+  "text": "The session's transcript is a JSONL file, one line per turn."
+ },
+ "T09_11": {
+  "text": "Version zero point two point eight shipped on October eight."
+ },
+ "T11_15": {
+  "text": "It's ten fifteen in the morning on the twelfth of October."
+ },
+ "T12_10": {
+  "text": "It doesn't replace Claude Code."
+ }
 }

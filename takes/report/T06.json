@@ -1,0 +1,100 @@
+{
+ "take": "T06",
+ "file": "T06.m4a",
+ "verdict": "PASS",
+ "redo_reasons": [],
+ "warnings": [
+  "source codec aac is lossy; Voice Memos should be set to Lossless"
+ ],
+ "source": {
+  "codec": "aac",
+  "sample_rate": 48000,
+  "bit_depth": null,
+  "channels": 2,
+  "duration": 52.970667
+ },
+ "duration_s": 52.91,
+ "wav_sample_rate": 48000,
+ "peak_dbfs": -10.83,
+ "clipped_samples": 0,
+ "lufs": -31.5,
+ "noise_floor_dbfs": -75.82,
+ "p10_frame_dbfs": -73.53,
+ "speech_rms_dbfs": -32.38,
+ "snr_db": 43.44,
+ "hum": null,
+ "wer": 0.0,
+ "header_heard": "take six",
+ "flagged_lines": [],
+ "missing_lines": [],
+ "retaken_lines": [],
+ "extra_speech": [],
+ "notes": [],
+ "lines": [
+  {
+   "text": "Each session remembers its project, its title, and what it was doing.",
+   "heard": "Each session remembers its project, its title, and what it was doing.",
+   "wer": 0.0,
+   "line": 1,
+   "start": 4.48,
+   "end": 9.76
+  },
+  {
+   "text": "Start a new one with Command N, and it opens in the right folder, every time.",
+   "heard": "Start a new one with Command N and it opens in the right folder every time.",
+   "wer": 0.0,
+   "line": 2,
+   "start": 9.76,
+   "end": 15.36
+  },
+  {
+   "text": "When a session needs you, it moves to the Needs you column, whatever project it's in.",
+   "heard": "When a session needs you, it moves to the Needs You column, whatever project it's in.",
+   "wer": 0.0,
+   "line": 3,
+   "start": 15.36,
+   "end": 22.685
+  },
+  {
+   "text": "A permission prompt, a question, or a finished task: you'll see it there first.",
+   "heard": "A permission prompt, a question, or a finished task, you'll see it there first.",
+   "wer": 0.0,
+   "line": 4,
+   "start": 22.815,
+   "end": 28.16
+  },
+  {
+   "text": "Click it, answer, and get back to what you were doing.",
+   "heard": "Click it, answer, and get back to what you were doing.",
+   "wer": 0.0,
+   "line": 5,
+   "start": 28.16,
+   "end": 32.32
+  },
+  {
+   "text": "Sessions you're finished with can be archived, and brought back whenever you need them.",
+   "heard": "Sessions you're finished with can be archived and brought back whenever you need them.",
+   "wer": 0.0,
+   "line": 6,
+   "start": 32.32,
+   "end": 37.2
+  },
+  {
+   "text": "Duo even keeps sessions past Claude Code's thirty-day cleanup, so your history doesn't quietly disappear.",
+   "heard": "Duo even keeps sessions past Claude Code's 30 day cleanup so your history doesn't quietly disappear.",
+   "wer": 0.0,
+   "line": 7,
+   "start": 37.2,
+   "end": 43.84
+  },
+  {
+   "text": "Search finds anything you've written or discussed, across every project, by meaning as well as by words.",
+   "heard": "Search finds anything you've written or discussed across every project by meaning as well as by words.",
+   "wer": 0.0,
+   "line": 8,
+   "start": 43.84,
+   "end": 50.675
+  }
+ ],
+ "asr_words": 118
+}

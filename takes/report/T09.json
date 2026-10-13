@@ -1,0 +1,164 @@
+{
+ "take": "T09",
+ "file": "T09.m4a",
+ "verdict": "REDO LINES (4, 11)",
+ "redo_reasons": [],
+ "warnings": [
+  "source codec aac is lossy; Voice Memos should be set to Lossless"
+ ],
+ "source": {
+  "codec": "aac",
+  "sample_rate": 48000,
+  "bit_depth": null,
+  "channels": 2,
+  "duration": 83.776
+ },
+ "duration_s": 83.71,
+ "wav_sample_rate": 48000,
+ "peak_dbfs": -9.42,
+ "clipped_samples": 0,
+ "lufs": -30.4,
+ "noise_floor_dbfs": -77.46,
+ "p10_frame_dbfs": -74.75,
+ "speech_rms_dbfs": -31.23,
+ "snr_db": 46.24,
+ "hum": null,
+ "wer": 0.037,
+ "header_heard": "take nine",
+ "flagged_lines": [
+  4,
+  11
+ ],
+ "missing_lines": [],
+ "retaken_lines": [],
+ "extra_speech": [
+  {
+   "at": 8.2,
+   "text": "Mac OS."
+  }
+ ],
+ "notes": [],
+ "lines": [
+  {
+   "text": "Duo is a native Mac app, built in Swift, and it runs on macOS.",
+   "heard": "Duo is a native Mac app built in Swift and it runs on",
+   "wer": 0.071,
+   "line": 1,
+   "start": 4.4,
+   "end": 8.16
+  },
+  {
+   "text": "It's open source, and the releases are on GitHub.",
+   "heard": "It's open source and the releases are on GitHub.",
+   "wer": 0.0,
+   "line": 2,
+   "start": 9.6,
+   "end": 13.44
+  },
+  {
+   "text": "Each project has a PROJECT dot M D, and a CLAUDE dot M D for Claude's own notes.",
+   "heard": "Each project has a project.md and a Claude.md for Claude's own notes.",
+   "wer": 0.0,
+   "line": 3,
+   "start": 13.44,
+   "end": 20.24
+  },
+  {
+   "text": "The session's transcript is a JSONL file, one line per turn.",
+   "heard": "The session's transcript is a JSON L file, one line per turn.",
+   "wer": 0.182,
+   "line": 4,
+   "start": 20.24,
+   "end": 25.84
+  },
+  {
+   "text": "The left pane, the middle pane, and the right pane.",
+   "heard": "The left pane, the middle pane, and the right pane.",
+   "wer": 0.0,
+   "line": 5,
+   "start": 25.84,
+   "end": 29.84
+  },
+  {
+   "text": "Terminal mode, chat mode, and the Needs you queue.",
+   "heard": "Terminal mode, chat mode, and the needs you queue.",
+   "wer": 0.0,
+   "line": 6,
+   "start": 29.84,
+   "end": 34.16
+  },
+  {
+   "text": "Archive Session, or Delete Session, from the right-click menu.",
+   "heard": "Archive session or delete session from the right click menu.",
+   "wer": 0.0,
+   "line": 7,
+   "start": 34.16,
+   "end": 38.8
+  },
+  {
+   "text": "Claude ran three tool calls: Read, Edit, and Bash.",
+   "heard": "Claude ran three tool calls, read, edit, and bash.",
+   "wer": 0.0,
+   "line": 8,
+   "start": 38.8,
+   "end": 43.44
+  },
+  {
+   "text": "Paste a screenshot, and you'll see a preview before you send it.",
+   "heard": "Paste a screenshot and you'll see a preview before you send it.",
+   "wer": 0.0,
+   "line": 9,
+   "start": 43.44,
+   "end": 47.84
+  },
+  {
+   "text": "The UI updates in real time, over a local socket.",
+   "heard": "The UI updates in real time over a local socket.",
+   "wer": 0.0,
+   "line": 10,
+   "start": 47.84,
+   "end": 52.56
+  },
+  {
+   "text": "Version zero point two point eight shipped on October eight.",
+   "heard": "Version 0.2.8 shipped on October 8.",
+   "wer": 0.2,
+   "line": 11,
+   "start": 52.56,
+   "end": 58.24
+  },
+  {
+   "text": "It took twelve minutes, forty-five seconds, and about thirty thousand tokens.",
+   "heard": "It took 12 minutes, 45 seconds, and about 30,000 tokens.",
+   "wer": 0.083,
+   "line": 12,
+   "start": 58.24,
+   "end": 64.56
+  },
+  {
+   "text": "Settings, Projects, Sessions, Documents, and Search.",
+   "heard": "Settings, projects, sessions, documents, and search.",
+   "wer": 0.0,
+   "line": 13,
+   "start": 64.56,
+   "end": 69.28
+  },
+  {
+   "text": "Check the console, the logs, and the URL in the address bar.",
+   "heard": "Check the console, the logs, and the URL in the address bar.",
+   "wer": 0.0,
+   "line": 14,
+   "start": 69.28,
+   "end": 73.7
+  },
+  {
+   "text": "Shelf-scan, checkout-redesign, refunds-api-spec, and onboarding-v3 are sample projects.",
+   "heard": "Shelf scan, checkout redesign, refunds API spec, and onboarding V3 are sample projects.",
+   "wer": 0.0,
+   "line": 15,
+   "start": 74.94,
+   "end": 83.525
+  }
+ ],
+ "asr_words": 157
+}

@@ -1,0 +1,150 @@
+{
+ "take": "T10",
+ "file": "T10.m4a",
+ "verdict": "REDO LINES (2)",
+ "redo_reasons": [],
+ "warnings": [
+  "source codec aac is lossy; Voice Memos should be set to Lossless"
+ ],
+ "source": {
+  "codec": "aac",
+  "sample_rate": 48000,
+  "bit_depth": null,
+  "channels": 2,
+  "duration": 38.976
+ },
+ "duration_s": 38.91,
+ "wav_sample_rate": 48000,
+ "peak_dbfs": -11.26,
+ "clipped_samples": 0,
+ "lufs": -30.6,
+ "noise_floor_dbfs": -77.19,
+ "p10_frame_dbfs": -72.5,
+ "speech_rms_dbfs": -30.83,
+ "snr_db": 46.36,
+ "hum": null,
+ "wer": 0.018,
+ "header_heard": "",
+ "flagged_lines": [
+  2
+ ],
+ "missing_lines": [],
+ "retaken_lines": [],
+ "extra_speech": [],
+ "notes": [],
+ "lines": [
+  {
+   "text": "Okay, so here's the thing I wanted to show you.",
+   "heard": "Okay, so here's the thing I wanted to show you.",
+   "wer": 0.0,
+   "line": 1,
+   "start": 2.21,
+   "end": 4.88
+  },
+  {
+   "text": "You know how I always have about fifteen terminal windows open?",
+   "heard": "You know how I always have about 15 terminals open?",
+   "wer": 0.182,
+   "line": 2,
+   "start": 4.88,
+   "end": 7.92
+  },
+  {
+   "text": "Yeah.",
+   "heard": "Yeah,",
+   "wer": 0.0,
+   "line": 3,
+   "start": 7.92,
+   "end": 8.4
+  },
+  {
+   "text": "That stopped working for me a while ago.",
+   "heard": "that stopped working for me a while ago.",
+   "wer": 0.0,
+   "line": 4,
+   "start": 8.4,
+   "end": 10.32
+  },
+  {
+   "text": "So I built this.",
+   "heard": "So I built this.",
+   "wer": 0.0,
+   "line": 5,
+   "start": 10.32,
+   "end": 11.265
+  },
+  {
+   "text": "It's called Duo.",
+   "heard": "It's called Duo.",
+   "wer": 0.0,
+   "line": 6,
+   "start": 11.265,
+   "end": 12.8
+  },
+  {
+   "text": "Every project gets its own space, and every session I've ever run with Claude is in there.",
+   "heard": "Every project gets its own space, and every session I've ever run with Claude is in there.",
+   "wer": 0.0,
+   "line": 7,
+   "start": 12.8,
+   "end": 18.0
+  },
+  {
+   "text": "See this column on the right?",
+   "heard": "See this column on the right?",
+   "wer": 0.0,
+   "line": 8,
+   "start": 18.0,
+   "end": 19.92
+  },
+  {
+   "text": "Those are the ones waiting on me.",
+   "heard": "Those are the ones waiting on me.",
+   "wer": 0.0,
+   "line": 9,
+   "start": 19.92,
+   "end": 22.0
+  },
+  {
+   "text": "This one's asking for permission to run the tests.",
+   "heard": "This one's asking for permission to run the tests.",
+   "wer": 0.0,
+   "line": 10,
+   "start": 22.0,
+   "end": 25.04
+  },
+  {
+   "text": "This one has a question about the database.",
+   "heard": "This one has a question about the database.",
+   "wer": 0.0,
+   "line": 11,
+   "start": 25.04,
+   "end": 27.76
+  },
+  {
+   "text": "And this one's just done.",
+   "heard": "And this one's just done.",
+   "wer": 0.0,
+   "line": 12,
+   "start": 27.76,
+   "end": 29.6
+  },
+  {
+   "text": "I click it, I read what it did, and I move on.",
+   "heard": "I click it, I read what it did, and I move on.",
+   "wer": 0.0,
+   "line": 13,
+   "start": 29.6,
+   "end": 32.96
+  },
+  {
+   "text": "Honestly, it's the first time in months I haven't lost track of something.",
+   "heard": "Honestly, it's the first time in months I haven't lost track of something.",
+   "wer": 0.0,
+   "line": 14,
+   "start": 32.96,
+   "end": 37.49
+  }
+ ],
+ "asr_words": 113
+}

@@ -1,0 +1,107 @@
+{
+ "take": "T05",
+ "file": "T05.m4a",
+ "verdict": "REDO LINES (7)",
+ "redo_reasons": [],
+ "warnings": [
+  "source codec aac is lossy; Voice Memos should be set to Lossless"
+ ],
+ "source": {
+  "codec": "aac",
+  "sample_rate": 48000,
+  "bit_depth": null,
+  "channels": 2,
+  "duration": 54.762667
+ },
+ "duration_s": 54.7,
+ "wav_sample_rate": 48000,
+ "peak_dbfs": -10.04,
+ "clipped_samples": 0,
+ "lufs": -30.9,
+ "noise_floor_dbfs": -73.04,
+ "p10_frame_dbfs": -70.11,
+ "speech_rms_dbfs": -31.71,
+ "snr_db": 41.33,
+ "hum": null,
+ "wer": 0.114,
+ "header_heard": "take five",
+ "flagged_lines": [],
+ "missing_lines": [
+  7
+ ],
+ "retaken_lines": [],
+ "extra_speech": [],
+ "notes": [],
+ "lines": [
+  {
+   "text": "Every project in Duo is just a folder on your Mac.",
+   "heard": "Every project in Duo is just a folder on your Mac.",
+   "wer": 0.0,
+   "line": 1,
+   "start": 4.195,
+   "end": 7.52
+  },
+  {
+   "text": "Open one, and you'll see its files on the left, its sessions in the middle, and whatever you're reading on the right.",
+   "heard": "Open one and you'll see its files on the left, its sessions in the middle, and whatever you're reading on the right.",
+   "wer": 0.0,
+   "line": 2,
+   "start": 7.52,
+   "end": 13.44
+  },
+  {
+   "text": "Duo keeps a short note for each project, called PROJECT dot M D, with its goal and its next step.",
+   "heard": "Duo keeps a short note for each project called Project.md with its goal and its next step.",
+   "wer": 0.0,
+   "line": 3,
+   "start": 13.44,
+   "end": 20.4
+  },
+  {
+   "text": "Drag a file from the tree into the chat, and Claude knows exactly which one you mean.",
+   "heard": "Drag a file from the tree into the chat, and Claude knows exactly which one you mean.",
+   "wer": 0.0,
+   "line": 4,
+   "start": 20.4,
+   "end": 25.52
+  },
+  {
+   "text": "Markdown opens in a real editor, so you can fix a typo without leaving the conversation.",
+   "heard": "Markdown opens in a real editor, so you can fix a typo without leaving the conversation.",
+   "wer": 0.0,
+   "line": 5,
+   "start": 25.52,
+   "end": 31.36
+  },
+  {
+   "text": "When Claude edits a document you have open, its changes are highlighted, right where you're looking.",
+   "heard": "When Claude edits a document you have open, its changes are highlighted right where you're looking.",
+   "wer": 0.0,
+   "line": 6,
+   "start": 31.36,
+   "end": 38.565
+  },
+  {
+   "line": 7,
+   "text": "HTML opens as a page, so a prototype looks the way it will in a browser.",
+   "missing": true
+  },
+  {
+   "text": "PowerPoint decks and Word documents open in a tab too.",
+   "heard": "PowerPoint decks and Word documents open in a tab too.",
+   "wer": 0.0,
+   "line": 8,
+   "start": 43.36,
+   "end": 47.68
+  },
+  {
+   "text": "Everything stays as plain files, so the tools you already use keep working.",
+   "heard": "Everything stays as plain files, so the tools you already use keep working.",
+   "wer": 0.0,
+   "line": 9,
+   "start": 47.68,
+   "end": 52.91
+  }
+ ],
+ "asr_words": 124
+}

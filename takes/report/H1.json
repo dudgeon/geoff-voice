@@ -1,0 +1,89 @@
+{
+ "take": "H1",
+ "file": "H1.m4a",
+ "verdict": "PASS",
+ "redo_reasons": [],
+ "warnings": [
+  "source codec aac is lossy; Voice Memos should be set to Lossless"
+ ],
+ "source": {
+  "codec": "aac",
+  "sample_rate": 48000,
+  "bit_depth": null,
+  "channels": 2,
+  "duration": 29.333333
+ },
+ "duration_s": 29.27,
+ "wav_sample_rate": 48000,
+ "peak_dbfs": -12.22,
+ "clipped_samples": 0,
+ "lufs": -30.7,
+ "noise_floor_dbfs": -71.04,
+ "p10_frame_dbfs": -68.71,
+ "speech_rms_dbfs": -30.99,
+ "snr_db": 40.05,
+ "hum": null,
+ "wer": 0.0,
+ "header_heard": "",
+ "flagged_lines": [],
+ "missing_lines": [],
+ "retaken_lines": [],
+ "extra_speech": [
+  {
+   "at": 2.2,
+   "text": "Take H1."
+  }
+ ],
+ "notes": [],
+ "lines": [
+  {
+   "text": "Here's a project I've been working on for a few weeks.",
+   "heard": "Here's a project I've been working on for a few weeks.",
+   "wer": 0.0,
+   "line": 1,
+   "start": 4.56,
+   "end": 7.6
+  },
+  {
+   "text": "On the left are its files, and the sessions I've run in it are in the middle.",
+   "heard": "On the left are its files, and the sessions I've run in it are in the middle.",
+   "wer": 0.0,
+   "line": 2,
+   "start": 7.6,
+   "end": 12.08
+  },
+  {
+   "text": "This one finished overnight, so it's waiting for me to take a look.",
+   "heard": "This one finished overnight, so it's waiting for me to take a look.",
+   "wer": 0.0,
+   "line": 3,
+   "start": 12.08,
+   "end": 16.16
+  },
+  {
+   "text": "I'll open its notes on the right and read what it changed.",
+   "heard": "I'll open its notes on the right and read what it changed.",
+   "wer": 0.0,
+   "line": 4,
+   "start": 16.16,
+   "end": 20.0
+  },
+  {
+   "text": "Everything looks good, so I'll archive the session and move on to the next one.",
+   "heard": "Everything looks good, so I'll archive the session and move on to the next one.",
+   "wer": 0.0,
+   "line": 5,
+   "start": 20.0,
+   "end": 24.56
+  },
+  {
+   "text": "If I need it again later, it's one click away in the archive.",
+   "heard": "If I need it again later, it's one click away in the archive.",
+   "wer": 0.0,
+   "line": 6,
+   "start": 24.56,
+   "end": 28.93
+  }
+ ],
+ "asr_words": 83
+}
