@@ -23,3 +23,25 @@ Data: T01–T03, 56–57 clips, 3.4 min. SIM = ECAPA cosine to the centroid of G
 - VoxCPM2 LoRA at batch 2 x accum 8 swapped (28 GB, 46 s/step); batch 1 x accum 4 at 17.5 GB ran at 7 s/step.
 
 **Decision (2026-10-12, DL-173):** Geoff locked in VoxCPM2 + LoRA step 100 for the video. Keep runs/voxcpm-lora1/ckpt/step_0000100. A retrain follows when he records more takes.
+
+# v2 (2026-10-13)
+
+Data: T01–T12, 153 clips, 10.5 min (`runs/v2/data`; T08_12 dropped, T10_03 too short). Recipe unchanged (train/lora.yaml), 400 steps,
+7 s/step once the Mac had free memory (a leaking macOS service had filled swap; the first two attempts thrashed at 70–190 s/step).
+SIM reference is now Geoff's real H1/H2 recordings (13 clips; leave-one-out ceiling 0.852), so these numbers are lower than
+the v1 table above and only comparable within this table. Scores: `eval/scores-v2.json`.
+
+| system | SIM held | SIM video | SIM same line | WER | words/s |
+|---|---|---|---|---|---|
+| v1 (step 100) | 0.649 | 0.685 | 0.619 | 1.8% | 2.97 |
+| v2 step 150 | 0.659 | 0.686 | 0.626 | 1.6% | 2.86 |
+| **v2 step 200** | **0.662** | 0.696 | **0.628** | **1.4%** | 2.93 |
+| v2 step 250 | 0.640 | 0.699 | 0.616 | 2.0% | 2.98 |
+| v2 step 300 | 0.657 | 0.697 | 0.620 | 1.7% | 2.87 |
+| v2 step 400 | 0.641 | 0.706 | 0.609 | 1.7% | 2.86 |
+| real (ceiling) | 0.852 | – | – | 0.0% | 2.96 |
+
+- Picked: v2 step 200, packaged as `voices/geoff-voxcpm2-v2`. Best on held-out and same-line SIM and on WER; beats v1 on 17/25 lines. No line runs long or garbles.
+- Later checkpoints drift toward the video-line style (SIM video rises to 0.706 at 400) while held-out SIM falls: more steps overfit.
+- The gain over v1 is real but modest (+0.013 SIM held, −0.4 pt WER). The next lever is likely more varied data rather than more steps.
+

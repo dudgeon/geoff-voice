@@ -399,6 +399,7 @@ def train(
                 )
 
             if device_is_mps(accelerator) and step % log_interval == 0:
+                torch.mps.empty_cache()   # hand cached blocks back, so the driver's share doesn't creep up (v2: 15 -> 19 GiB in 20 steps)
                 print(f"[geoff-voice] step {step} {(time.time()-_t_start_step[1])/(step-_t_start_step[0]+1):.1f}s/step "
                       f"mps_driver={torch.mps.driver_allocated_memory()/2**30:.1f}GiB", file=sys.stderr, flush=True)
             if (step % save_interval == 0 or step == num_iters - 1) and accelerator.rank == 0:

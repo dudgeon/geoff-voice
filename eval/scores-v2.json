@@ -1,0 +1,1595 @@
+{
+ "reference": {
+  "source": "heldout",
+  "n": 13
+ },
+ "real": {
+  "sim_heldout": 0.8516722244088929,
+  "sim_video": null,
+  "wer": 0.0,
+  "wps": 2.9647741190573504,
+  "clips": [
+   {
+    "id": "H1-1",
+    "sim": 0.8556915592855909,
+    "wer": 0.0,
+    "dur": 3.04,
+    "wps": 3.6184210526315788
+   },
+   {
+    "id": "H1-2",
+    "sim": 0.8602293076062612,
+    "wer": 0.0,
+    "dur": 4.48,
+    "wps": 3.7946428571428568
+   },
+   {
+    "id": "H1-3",
+    "sim": 0.8107923229602493,
+    "wer": 0.0,
+    "dur": 4.08,
+    "wps": 3.1862745098039214
+   },
+   {
+    "id": "H1-4",
+    "sim": 0.8637425125796305,
+    "wer": 0.0,
+    "dur": 3.84,
+    "wps": 3.125
+   },
+   {
+    "id": "H1-5",
+    "sim": 0.8674572323636152,
+    "wer": 0.0,
+    "dur": 4.56,
+    "wps": 3.2894736842105265
+   },
+   {
+    "id": "H1-6",
+    "sim": 0.8089726635212985,
+    "wer": 0.0,
+    "dur": 4.37,
+    "wps": 2.974828375286041
+   },
+   {
+    "id": "H2-1",
+    "sim": 0.8816366910913263,
+    "wer": 0.0,
+    "dur": 4.16,
+    "wps": 2.4038461538461537
+   },
+   {
+    "id": "H2-2",
+    "sim": 0.894607645350776,
+    "wer": 0.0,
+    "dur": 5.68,
+    "wps": 2.1126760563380285
+   },
+   {
+    "id": "H2-3",
+    "sim": 0.860708061865088,
+    "wer": 0.0,
+    "dur": 4.56,
+    "wps": 2.8508771929824563
+   },
+   {
+    "id": "H2-4",
+    "sim": 0.8562092971833163,
+    "wer": 0.0,
+    "dur": 5.68,
+    "wps": 2.8169014084507045
+   },
+   {
+    "id": "H2-5",
+    "sim": 0.8690044973333043,
+    "wer": 0.0,
+    "dur": 4.4,
+    "wps": 2.954545454545454
+   },
+   {
+    "id": "H2-6",
+    "sim": 0.8345282760449552,
+    "wer": 0.0,
+    "dur": 4.64,
+    "wps": 3.2327586206896552
+   },
+   {
+    "id": "H2-7",
+    "sim": 0.8081588501301983,
+    "wer": 0.0,
+    "dur": 4.125,
+    "wps": 2.1818181818181817
+   }
+  ]
+ },
+ "systems": {
+  "v1-100": {
+   "sim_heldout": 0.6492752651149724,
+   "sim_video": 0.6848441010235363,
+   "sim_same_line": 0.6194184117925803,
+   "wer": 0.017537329819938514,
+   "wps": 2.9657885517688554,
+   "n": 25,
+   "lines": [
+    {
+     "id": "H1-1",
+     "set": "heldout",
+     "sim": 0.5452446577712995,
+     "wer": 0.0,
+     "dur": 3.68,
+     "wps": 2.9891304347826084,
+     "asr": "Here's a project I've been working on for a few weeks.",
+     "sim_same_line": 0.5044649381462765
+    },
+    {
+     "id": "H1-2",
+     "set": "heldout",
+     "sim": 0.6506384593422916,
+     "wer": 0.0,
+     "dur": 4.64,
+     "wps": 3.6637931034482762,
+     "asr": "On the left are its files and the sessions I've run in it are in the middle.",
+     "sim_same_line": 0.5934988867999023
+    },
+    {
+     "id": "H1-3",
+     "set": "heldout",
+     "sim": 0.6348485046456085,
+     "wer": 0.0,
+     "dur": 4.48,
+     "wps": 2.901785714285714,
+     "asr": "This one finished overnight, so it's waiting for me to take a look.",
+     "sim_same_line": 0.5896629875477255
+    },
+    {
+     "id": "H1-4",
+     "set": "heldout",
+     "sim": 0.6565938270372902,
+     "wer": 0.0,
+     "dur": 2.56,
+     "wps": 4.6875,
+     "asr": "I'll open its notes on the right and read what it changed.",
+     "sim_same_line": 0.5830687530883155
+    },
+    {
+     "id": "H1-5",
+     "set": "heldout",
+     "sim": 0.6672702075361833,
+     "wer": 0.0,
+     "dur": 5.6,
+     "wps": 2.678571428571429,
+     "asr": "Everything looks good, so I'll archive the session and move on to the next one.",
+     "sim_same_line": 0.6488709903048948
+    },
+    {
+     "id": "H1-6",
+     "set": "heldout",
+     "sim": 0.5700791530533085,
+     "wer": 0.0,
+     "dur": 4.32,
+     "wps": 3.009259259259259,
+     "asr": "If I need it again later, it's one click away in the archive.",
+     "sim_same_line": 0.624166631461324
+    },
+    {
+     "id": "H2-1",
+     "set": "heldout",
+     "sim": 0.7147326831635785,
+     "wer": 0.0,
+     "dur": 4.48,
+     "wps": 2.2321428571428568,
+     "asr": "Let's start a new session in the checkout redesign project.",
+     "sim_same_line": 0.6317577239872343
+    },
+    {
+     "id": "H2-2",
+     "set": "heldout",
+     "sim": 0.7043220705887681,
+     "wer": 0.0,
+     "dur": 5.28,
+     "wps": 2.2727272727272725,
+     "asr": "Claude reads the PRD, asks two quick questions, and gets to work.",
+     "sim_same_line": 0.6889283684818545
+    },
+    {
+     "id": "H2-3",
+     "set": "heldout",
+     "sim": 0.6911834709209238,
+     "wer": 0.0,
+     "dur": 3.84,
+     "wps": 3.385416666666667,
+     "asr": "While it runs, I can switch to another project without losing my place.",
+     "sim_same_line": 0.6762910675491082
+    },
+    {
+     "id": "H2-4",
+     "set": "heldout",
+     "sim": 0.6337234519345232,
+     "wer": 0.0625,
+     "dur": 5.44,
+     "wps": 2.941176470588235,
+     "asr": "When it's done, the session lands and needs you with a short summary of what changed",
+     "sim_same_line": 0.6226664399091288
+    },
+    {
+     "id": "H2-5",
+     "set": "heldout",
+     "sim": 0.6541874690211966,
+     "wer": 0.0,
+     "dur": 4.8,
+     "wps": 2.7083333333333335,
+     "asr": "I open the edited file on the right, and every change is highlighted.",
+     "sim_same_line": 0.6757258913209618
+    },
+    {
+     "id": "H2-6",
+     "set": "heldout",
+     "sim": 0.6490148224966911,
+     "wer": 0.0,
+     "dur": 4.64,
+     "wps": 3.2327586206896552,
+     "asr": "If something looks wrong, I just say so in the chat, and Claude fixes it.",
+     "sim_same_line": 0.5609389793425142
+    },
+    {
+     "id": "H2-7",
+     "set": "heldout",
+     "sim": 0.6687396689829763,
+     "wer": 0.0,
+     "dur": 4.64,
+     "wps": 1.9396551724137931,
+     "asr": "That's the whole loop, ask, check, and keep going.",
+     "sim_same_line": 0.6523976953643041
+    },
+    {
+     "id": "S0-1",
+     "set": "video",
+     "sim": 0.6716136139799314,
+     "wer": 0.17391304347826086,
+     "dur": 7.2,
+     "wps": 3.194444444444444,
+     "asr": "Duo is a desktop client for the claud code CLI that makes it easier to stay organized and get work done."
+    },
+    {
+     "id": "S1-1",
+     "set": "video",
+     "sim": 0.6940146050965573,
+     "wer": 0.0,
+     "dur": 8.32,
+     "wps": 2.8846153846153846,
+     "asr": "I found that when I was working with Claude Code, I would usually be juggling multiple terminals, finder windows, text editors, and browser tabs."
+    },
+    {
+     "id": "S1-2",
+     "set": "video",
+     "sim": 0.6611734429252022,
+     "wer": 0.0,
+     "dur": 11.52,
+     "wps": 3.732638888888889,
+     "asr": "I would often open a new terminal window for a quick task, and either take a bunch of time to pick the right starting directory or lose track of where I opened which sessions if I wanted to come back to them later."
+    },
+    {
+     "id": "S2-1",
+     "set": "video",
+     "sim": 0.738054932804244,
+     "wer": 0.0,
+     "dur": 13.76,
+     "wps": 2.761627906976744,
+     "asr": "Duo brings all the tools you need together into a single window: a pane for managing files and projects, a terminal or chat view for working with Claude, and a flexible editor for viewing and working with files."
+    },
+    {
+     "id": "S3-1",
+     "set": "video",
+     "sim": 0.718259483744024,
+     "wer": 0.09090909090909091,
+     "dur": 6.72,
+     "wps": 3.2738095238095237,
+     "asr": "The first time you open Duo, you'll see all of your previous Cloudcode sessions, and you can resume any of them."
+    },
+    {
+     "id": "S3-2",
+     "set": "video",
+     "sim": 0.6100969770421553,
+     "wer": 0.0,
+     "dur": 4.32,
+     "wps": 2.7777777777777777,
+     "asr": "Duo also shows you any sessions that are waiting for your input."
+    },
+    {
+     "id": "S4-1",
+     "set": "video",
+     "sim": 0.6723308431530035,
+     "wer": 0.0,
+     "dur": 5.28,
+     "wps": 3.2196969696969697,
+     "asr": "When you click a Claude Code session, it resumes right where you left off, in the terminal."
+    },
+    {
+     "id": "S4-2",
+     "set": "video",
+     "sim": 0.6955507001303242,
+     "wer": 0.0,
+     "dur": 10.24,
+     "wps": 3.125,
+     "asr": "Duo helps you keep track of many sessions at once, close one and come back to it later, or archive or delete the ones you're done with to cut down on clutter."
+    },
+    {
+     "id": "S5-1",
+     "set": "video",
+     "sim": 0.6502417296487989,
+     "wer": 0.1111111111111111,
+     "dur": 3.84,
+     "wps": 2.34375,
+     "asr": "The terminal runs the full Cloud Code terminal interface."
+    },
+    {
+     "id": "S6-1",
+     "set": "video",
+     "sim": 0.7113641197762456,
+     "wer": 0.0,
+     "dur": 10.4,
+     "wps": 2.980769230769231,
+     "asr": "If you prefer something tidier, Duo also has a chat mode which folds the steps Claude takes along the way, like tool calls and file edits, into rows you can open."
+    },
+    {
+     "id": "S6-2",
+     "set": "video",
+     "sim": 0.6757823212342533,
+     "wer": 0.0,
+     "dur": 9.6,
+     "wps": 3.125,
+     "asr": "Writing is easier in chat mode too. Click and drag to select, use the Mac shortcuts you already know, and see a preview of any image or text you paste."
+    },
+    {
+     "id": "S6-3",
+     "set": "video",
+     "sim": 0.719646442747697,
+     "wer": 0.0,
+     "dur": 6.24,
+     "wps": 2.0833333333333335,
+     "asr": "Most slash commands, like skill invocations and model pickers, work in chat mode."
+    }
+   ]
+  },
+  "v2-150": {
+   "sim_heldout": 0.6590789167809609,
+   "sim_video": 0.6859900552378688,
+   "sim_same_line": 0.6259807613881663,
+   "wer": 0.015719148001756698,
+   "wps": 2.8648750079072887,
+   "n": 25,
+   "lines": [
+    {
+     "id": "H1-1",
+     "set": "heldout",
+     "sim": 0.5672497402931488,
+     "wer": 0.0,
+     "dur": 3.84,
+     "wps": 2.8645833333333335,
+     "asr": "Here's a project I've been working on for a few weeks.",
+     "sim_same_line": 0.5231122109949943
+    },
+    {
+     "id": "H1-2",
+     "set": "heldout",
+     "sim": 0.6412364163442175,
+     "wer": 0.0,
+     "dur": 4.32,
+     "wps": 3.935185185185185,
+     "asr": "On the left are its files and the sessions I've run in it are in the middle.",
+     "sim_same_line": 0.5916503802498423
+    },
+    {
+     "id": "H1-3",
+     "set": "heldout",
+     "sim": 0.667189539355528,
+     "wer": 0.0,
+     "dur": 4.16,
+     "wps": 3.125,
+     "asr": "This one finished overnight so it's waiting for me to take a look.",
+     "sim_same_line": 0.6342968925030789
+    },
+    {
+     "id": "H1-4",
+     "set": "heldout",
+     "sim": 0.6505978888939955,
+     "wer": 0.0,
+     "dur": 3.36,
+     "wps": 3.5714285714285716,
+     "asr": "I'll open its notes on the right and read what it changed.",
+     "sim_same_line": 0.571791658009582
+    },
+    {
+     "id": "H1-5",
+     "set": "heldout",
+     "sim": 0.6602464119451977,
+     "wer": 0.0,
+     "dur": 5.44,
+     "wps": 2.7573529411764706,
+     "asr": "Everything looks good, so I'll archive the session and move on to the next one.",
+     "sim_same_line": 0.641985013218001
+    },
+    {
+     "id": "H1-6",
+     "set": "heldout",
+     "sim": 0.6050321251975486,
+     "wer": 0.0,
+     "dur": 4.48,
+     "wps": 2.901785714285714,
+     "asr": "If I need it again later, it's one click away in the archive.",
+     "sim_same_line": 0.668502089198025
+    },
+    {
+     "id": "H2-1",
+     "set": "heldout",
+     "sim": 0.7008818646216832,
+     "wer": 0.0,
+     "dur": 5.12,
+     "wps": 1.953125,
+     "asr": "Let's start a new session in the Checkout Redesign project.",
+     "sim_same_line": 0.624819426098708
+    },
+    {
+     "id": "H2-2",
+     "set": "heldout",
+     "sim": 0.6876987249644331,
+     "wer": 0.0,
+     "dur": 4.96,
+     "wps": 2.4193548387096775,
+     "asr": "Claude reads the PRD, asks two quick questions, and gets to work.",
+     "sim_same_line": 0.6923369910792007
+    },
+    {
+     "id": "H2-3",
+     "set": "heldout",
+     "sim": 0.7152829415534736,
+     "wer": 0.0,
+     "dur": 4.48,
+     "wps": 2.901785714285714,
+     "asr": "While it runs, I can switch to another project without losing my place.",
+     "sim_same_line": 0.6820812694428819
+    },
+    {
+     "id": "H2-4",
+     "set": "heldout",
+     "sim": 0.6664630688124493,
+     "wer": 0.0625,
+     "dur": 5.92,
+     "wps": 2.7027027027027026,
+     "asr": "When it's done, the session lands and needs you with a short summary of what changed.",
+     "sim_same_line": 0.6607773165797908
+    },
+    {
+     "id": "H2-5",
+     "set": "heldout",
+     "sim": 0.6797412303040743,
+     "wer": 0.0,
+     "dur": 4.64,
+     "wps": 2.8017241379310347,
+     "asr": "I open the edited file on the right and every change is highlighted.",
+     "sim_same_line": 0.6901485755023312
+    },
+    {
+     "id": "H2-6",
+     "set": "heldout",
+     "sim": 0.6886755933499653,
+     "wer": 0.0,
+     "dur": 5.44,
+     "wps": 2.7573529411764706,
+     "asr": "If something looks wrong, I just say so in the chat, and Claude fixes it.",
+     "sim_same_line": 0.5820951022408167
+    },
+    {
+     "id": "H2-7",
+     "set": "heldout",
+     "sim": 0.6377303725167757,
+     "wer": 0.0,
+     "dur": 4.64,
+     "wps": 1.9396551724137931,
+     "asr": "That's the whole loop: ask, check, and keep going.",
+     "sim_same_line": 0.5741529729289071
+    },
+    {
+     "id": "S0-1",
+     "set": "video",
+     "sim": 0.6955890547127912,
+     "wer": 0.17391304347826086,
+     "dur": 7.68,
+     "wps": 2.994791666666667,
+     "asr": "Duo is a desktop client for the cloud code CLI that makes it easier to stay organized and get work done."
+    },
+    {
+     "id": "S1-1",
+     "set": "video",
+     "sim": 0.6629761986928312,
+     "wer": 0.0,
+     "dur": 8.8,
+     "wps": 2.727272727272727,
+     "asr": "I found that when I was working with Claude Code, I would usually be juggling multiple terminals, finder windows, text editors, and browser tabs."
+    },
+    {
+     "id": "S1-2",
+     "set": "video",
+     "sim": 0.6648288792540985,
+     "wer": 0.0,
+     "dur": 12.16,
+     "wps": 3.536184210526316,
+     "asr": "I would often open a new terminal window for a quick task and either take a bunch of time to pick the right starting directory or lose track of where I opened which sessions if I wanted to come back to them later."
+    },
+    {
+     "id": "S2-1",
+     "set": "video",
+     "sim": 0.6765127105922857,
+     "wer": 0.0,
+     "dur": 13.12,
+     "wps": 2.8963414634146343,
+     "asr": "Duo brings all the tools you need together into a single window: a pane for managing files and projects, a terminal or chat view for working with Claude, and a flexible editor for viewing and working with files."
+    },
+    {
+     "id": "S3-1",
+     "set": "video",
+     "sim": 0.7323389600129028,
+     "wer": 0.045454545454545456,
+     "dur": 6.4,
+     "wps": 3.4375,
+     "asr": "The first time you open Duo, you'll see all of your previous Cloud Code sessions, and you can resume any of them."
+    },
+    {
+     "id": "S3-2",
+     "set": "video",
+     "sim": 0.6937475425105101,
+     "wer": 0.0,
+     "dur": 4.64,
+     "wps": 2.586206896551724,
+     "asr": "Duo also shows you any sessions that are waiting for your input."
+    },
+    {
+     "id": "S4-1",
+     "set": "video",
+     "sim": 0.6782915208190012,
+     "wer": 0.0,
+     "dur": 5.28,
+     "wps": 3.2196969696969697,
+     "asr": "When you click a Claude Code session, it resumes right where you left off in the terminal."
+    },
+    {
+     "id": "S4-2",
+     "set": "video",
+     "sim": 0.6968336782183326,
+     "wer": 0.0,
+     "dur": 10.24,
+     "wps": 3.125,
+     "asr": "Duo helps you keep track of many sessions at once. Close one and come back to it later, or archive or delete the ones you're done with to cut down on clutter."
+    },
+    {
+     "id": "S5-1",
+     "set": "video",
+     "sim": 0.662274204629477,
+     "wer": 0.1111111111111111,
+     "dur": 3.84,
+     "wps": 2.34375,
+     "asr": "The terminal runs the full Cloud Code terminal interface."
+    },
+    {
+     "id": "S6-1",
+     "set": "video",
+     "sim": 0.6982011646678863,
+     "wer": 0.0,
+     "dur": 11.04,
+     "wps": 2.807971014492754,
+     "asr": "If you prefer something tidier, Duo also has a chat mode, which folds the steps Claude takes along the way, like tool calls and file edits into rows you can open."
+    },
+    {
+     "id": "S6-2",
+     "set": "video",
+     "sim": 0.7067588399606908,
+     "wer": 0.0,
+     "dur": 9.44,
+     "wps": 3.1779661016949152,
+     "asr": "Writing is easier in chat mode too. Click and drag to select, use the Mac shortcuts you already know, and see a preview of any image or text you paste."
+    },
+    {
+     "id": "S6-3",
+     "set": "video",
+     "sim": 0.6635279087836174,
+     "wer": 0.0,
+     "dur": 6.08,
+     "wps": 2.138157894736842,
+     "asr": "Most slash commands, like skill invocations and model pickers, work in chat mode."
+    }
+   ]
+  },
+  "v2-200": {
+   "sim_heldout": 0.6620553177358264,
+   "sim_video": 0.6963567427043565,
+   "sim_same_line": 0.6283317363976406,
+   "wer": 0.013994001802926289,
+   "wps": 2.927473231060434,
+   "n": 25,
+   "lines": [
+    {
+     "id": "H1-1",
+     "set": "heldout",
+     "sim": 0.5969526121094579,
+     "wer": 0.0,
+     "dur": 3.68,
+     "wps": 2.9891304347826084,
+     "asr": "Here's a project I've been working on for a few weeks.",
+     "sim_same_line": 0.5844445560790359
+    },
+    {
+     "id": "H1-2",
+     "set": "heldout",
+     "sim": 0.6420985139870429,
+     "wer": 0.0,
+     "dur": 4.64,
+     "wps": 3.6637931034482762,
+     "asr": "On the left are its files and the sessions I've run in it are in the middle.",
+     "sim_same_line": 0.6086380415518244
+    },
+    {
+     "id": "H1-3",
+     "set": "heldout",
+     "sim": 0.6577125713429256,
+     "wer": 0.0,
+     "dur": 4.16,
+     "wps": 3.125,
+     "asr": "This one finished overnight so it's waiting for me to take a look.",
+     "sim_same_line": 0.6323133404261648
+    },
+    {
+     "id": "H1-4",
+     "set": "heldout",
+     "sim": 0.665654737904192,
+     "wer": 0.0,
+     "dur": 3.36,
+     "wps": 3.5714285714285716,
+     "asr": "I'll open its notes on the right and read what it changed.",
+     "sim_same_line": 0.5588781991167133
+    },
+    {
+     "id": "H1-5",
+     "set": "heldout",
+     "sim": 0.6432601862005782,
+     "wer": 0.0,
+     "dur": 5.76,
+     "wps": 2.604166666666667,
+     "asr": "Everything looks good, so I'll archive the session and move on to the next one.",
+     "sim_same_line": 0.6320921517045702
+    },
+    {
+     "id": "H1-6",
+     "set": "heldout",
+     "sim": 0.6426154757103641,
+     "wer": 0.0,
+     "dur": 4.48,
+     "wps": 2.901785714285714,
+     "asr": "If I need it again later, it's one click away in the archive.",
+     "sim_same_line": 0.7121478904176509
+    },
+    {
+     "id": "H2-1",
+     "set": "heldout",
+     "sim": 0.7163050931585386,
+     "wer": 0.0,
+     "dur": 4.64,
+     "wps": 2.1551724137931036,
+     "asr": "Let's start a new session in the Checkout Redesign project.",
+     "sim_same_line": 0.6428042361129668
+    },
+    {
+     "id": "H2-2",
+     "set": "heldout",
+     "sim": 0.6798948745796607,
+     "wer": 0.0,
+     "dur": 5.28,
+     "wps": 2.2727272727272725,
+     "asr": "Claude reads the PRD, asks two quick questions, and gets to work.",
+     "sim_same_line": 0.6829935254410261
+    },
+    {
+     "id": "H2-3",
+     "set": "heldout",
+     "sim": 0.7114798746390469,
+     "wer": 0.0,
+     "dur": 4.48,
+     "wps": 2.901785714285714,
+     "asr": "While it runs, I can switch to another project without losing my place.",
+     "sim_same_line": 0.6780228071164979
+    },
+    {
+     "id": "H2-4",
+     "set": "heldout",
+     "sim": 0.697519516729002,
+     "wer": 0.0625,
+     "dur": 5.6,
+     "wps": 2.857142857142857,
+     "asr": "When it's done, the session lands and needs you with a short summary of what changed.",
+     "sim_same_line": 0.6663557782049813
+    },
+    {
+     "id": "H2-5",
+     "set": "heldout",
+     "sim": 0.6561539928042492,
+     "wer": 0.0,
+     "dur": 4.8,
+     "wps": 2.7083333333333335,
+     "asr": "I open the edited file on the right, and every change is highlighted.",
+     "sim_same_line": 0.6675670233823692
+    },
+    {
+     "id": "H2-6",
+     "set": "heldout",
+     "sim": 0.6786122727485051,
+     "wer": 0.0,
+     "dur": 4.32,
+     "wps": 3.472222222222222,
+     "asr": "If something looks wrong, I just say so in the chat and Claude fixes it.",
+     "sim_same_line": 0.5479572635054748
+    },
+    {
+     "id": "H2-7",
+     "set": "heldout",
+     "sim": 0.6184594086521786,
+     "wer": 0.0,
+     "dur": 4.64,
+     "wps": 1.9396551724137931,
+     "asr": "That's the whole loop: ask, check, and keep going.",
+     "sim_same_line": 0.5540977601100511
+    },
+    {
+     "id": "S0-1",
+     "set": "video",
+     "sim": 0.7178590180866359,
+     "wer": 0.17391304347826086,
+     "dur": 7.68,
+     "wps": 2.994791666666667,
+     "asr": "Duo is a desktop client for the cloud code CLI that makes it easier to stay organized and get work done."
+    },
+    {
+     "id": "S1-1",
+     "set": "video",
+     "sim": 0.6596819492256127,
+     "wer": 0.041666666666666664,
+     "dur": 9.12,
+     "wps": 2.6315789473684212,
+     "asr": "I found that when I was working with clawed code, I would usually be juggling multiple terminals, finder windows, text editors, and browser tabs."
+    },
+    {
+     "id": "S1-2",
+     "set": "video",
+     "sim": 0.673299435934201,
+     "wer": 0.0,
+     "dur": 12.0,
+     "wps": 3.5833333333333335,
+     "asr": "I would often open a new terminal window for a quick task and either take a bunch of time to pick the right starting directory or lose track of where I opened which sessions if I wanted to come back to them later."
+    },
+    {
+     "id": "S2-1",
+     "set": "video",
+     "sim": 0.7154452887493671,
+     "wer": 0.02631578947368421,
+     "dur": 12.8,
+     "wps": 2.96875,
+     "asr": "Duo brings all the tools you need together into a single window: a pane for managing files and projects, a terminal or chat view for working with cloud and a flexible editor for viewing and working with files."
+    },
+    {
+     "id": "S3-1",
+     "set": "video",
+     "sim": 0.721496724092972,
+     "wer": 0.045454545454545456,
+     "dur": 6.4,
+     "wps": 3.4375,
+     "asr": "The first time you open Duo, you'll see all of your previous Claud code sessions and you can resume any of them."
+    },
+    {
+     "id": "S3-2",
+     "set": "video",
+     "sim": 0.6690865202065994,
+     "wer": 0.0,
+     "dur": 4.8,
+     "wps": 2.5,
+     "asr": "Duo also shows you any sessions that are waiting for your input."
+    },
+    {
+     "id": "S4-1",
+     "set": "video",
+     "sim": 0.6567073527295159,
+     "wer": 0.0,
+     "dur": 4.8,
+     "wps": 3.541666666666667,
+     "asr": "When you click a Claude Code session, it resumes right where you left off in the terminal."
+    },
+    {
+     "id": "S4-2",
+     "set": "video",
+     "sim": 0.7145414304711782,
+     "wer": 0.0,
+     "dur": 10.4,
+     "wps": 3.0769230769230766,
+     "asr": "Duo helps you keep track of many sessions at once, close one and come back to it later, or archive or delete the ones you're done with to cut down on clutter."
+    },
+    {
+     "id": "S5-1",
+     "set": "video",
+     "sim": 0.6717553700110024,
+     "wer": 0.0,
+     "dur": 3.84,
+     "wps": 2.34375,
+     "asr": "The terminal runs the full Claude Code terminal interface."
+    },
+    {
+     "id": "S6-1",
+     "set": "video",
+     "sim": 0.7477852041790057,
+     "wer": 0.0,
+     "dur": 8.96,
+     "wps": 3.4598214285714284,
+     "asr": "If you prefer something tidier, Duo also has a chat mode which folds the steps Claude takes along the way, like tool calls and file edits, into rows you can open."
+    },
+    {
+     "id": "S6-2",
+     "set": "video",
+     "sim": 0.7233694855034009,
+     "wer": 0.0,
+     "dur": 8.96,
+     "wps": 3.3482142857142856,
+     "asr": "Writing is easier in chat mode, too. Click and drag to select, use the Mac shortcuts you already know, and see a preview of any image or text you paste."
+    },
+    {
+     "id": "S6-3",
+     "set": "video",
+     "sim": 0.6852531332627871,
+     "wer": 0.0,
+     "dur": 6.08,
+     "wps": 2.138157894736842,
+     "asr": "Most slash commands, like skill invocations and model pickers, work in chat mode."
+    }
+   ]
+  },
+  "v2-250": {
+   "sim_heldout": 0.6404359527513249,
+   "sim_video": 0.6990518120149499,
+   "sim_same_line": 0.6157269543666503,
+   "wer": 0.020462737745346442,
+   "wps": 2.976288366955892,
+   "n": 25,
+   "lines": [
+    {
+     "id": "H1-1",
+     "set": "heldout",
+     "sim": 0.5678163545963392,
+     "wer": 0.0,
+     "dur": 3.68,
+     "wps": 2.9891304347826084,
+     "asr": "Here's a project I've been working on for a few weeks.",
+     "sim_same_line": 0.5604177662231906
+    },
+    {
+     "id": "H1-2",
+     "set": "heldout",
+     "sim": 0.656404642368251,
+     "wer": 0.0,
+     "dur": 4.32,
+     "wps": 3.935185185185185,
+     "asr": "On the left are its files, and the sessions I've run in it are in the middle.",
+     "sim_same_line": 0.617682253909108
+    },
+    {
+     "id": "H1-3",
+     "set": "heldout",
+     "sim": 0.5948164579481249,
+     "wer": 0.0,
+     "dur": 4.16,
+     "wps": 3.125,
+     "asr": "This one finished overnight, so it's waiting for me to take a look.",
+     "sim_same_line": 0.5831731843152769
+    },
+    {
+     "id": "H1-4",
+     "set": "heldout",
+     "sim": 0.6681458369336574,
+     "wer": 0.0,
+     "dur": 3.36,
+     "wps": 3.5714285714285716,
+     "asr": "I'll open its notes on the right and read what it changed.",
+     "sim_same_line": 0.5633893848402464
+    },
+    {
+     "id": "H1-5",
+     "set": "heldout",
+     "sim": 0.6311987937593194,
+     "wer": 0.0,
+     "dur": 5.44,
+     "wps": 2.7573529411764706,
+     "asr": "Everything looks good, so I'll archive the session and move on to the next one.",
+     "sim_same_line": 0.6318920864761282
+    },
+    {
+     "id": "H1-6",
+     "set": "heldout",
+     "sim": 0.5294981297827134,
+     "wer": 0.07692307692307693,
+     "dur": 4.48,
+     "wps": 2.901785714285714,
+     "asr": "If I need again later, it's one click away in the archive.",
+     "sim_same_line": 0.5980668658379089
+    },
+    {
+     "id": "H2-1",
+     "set": "heldout",
+     "sim": 0.6997773019117037,
+     "wer": 0.0,
+     "dur": 4.48,
+     "wps": 2.2321428571428568,
+     "asr": "Let's start a new session in the Checkout Redesign project.",
+     "sim_same_line": 0.611027186940706
+    },
+    {
+     "id": "H2-2",
+     "set": "heldout",
+     "sim": 0.6495836703006822,
+     "wer": 0.0,
+     "dur": 5.44,
+     "wps": 2.205882352941176,
+     "asr": "Claude reads the PRD, asks two quick questions, and gets to work.",
+     "sim_same_line": 0.6601057591891263
+    },
+    {
+     "id": "H2-3",
+     "set": "heldout",
+     "sim": 0.6964959503164316,
+     "wer": 0.0,
+     "dur": 4.16,
+     "wps": 3.125,
+     "asr": "While it runs, I can switch to another project without losing my place.",
+     "sim_same_line": 0.6547686077112342
+    },
+    {
+     "id": "H2-4",
+     "set": "heldout",
+     "sim": 0.6455859714289668,
+     "wer": 0.0625,
+     "dur": 5.6,
+     "wps": 2.857142857142857,
+     "asr": "When it's done, the session lands and needs you with a short summary of what changed",
+     "sim_same_line": 0.666806974338242
+    },
+    {
+     "id": "H2-5",
+     "set": "heldout",
+     "sim": 0.6891701273253641,
+     "wer": 0.0,
+     "dur": 5.12,
+     "wps": 2.5390625,
+     "asr": "I open the edited file on the right, and every change is highlighted.",
+     "sim_same_line": 0.6928841711425588
+    },
+    {
+     "id": "H2-6",
+     "set": "heldout",
+     "sim": 0.6748813778197476,
+     "wer": 0.0,
+     "dur": 4.16,
+     "wps": 3.605769230769231,
+     "asr": "If something looks wrong, I just say so in the chat and Claude fixes it.",
+     "sim_same_line": 0.6126289522828247
+    },
+    {
+     "id": "H2-7",
+     "set": "heldout",
+     "sim": 0.6222927712759216,
+     "wer": 0.0,
+     "dur": 4.64,
+     "wps": 1.9396551724137931,
+     "asr": "That's the whole loop: ask, check, and keep going.",
+     "sim_same_line": 0.5516072135599027
+    },
+    {
+     "id": "S0-1",
+     "set": "video",
+     "sim": 0.7007393942189799,
+     "wer": 0.17391304347826086,
+     "dur": 7.52,
+     "wps": 3.0585106382978724,
+     "asr": "Duo is a desktop client for the cloud code CLI that makes it easier to stay organized and get work done."
+    },
+    {
+     "id": "S1-1",
+     "set": "video",
+     "sim": 0.6922531595002246,
+     "wer": 0.041666666666666664,
+     "dur": 8.64,
+     "wps": 2.7777777777777777,
+     "asr": "I found that when I was working with Claud Code, I would usually be juggling multiple terminals, finder windows, text editors and browser tabs."
+    },
+    {
+     "id": "S1-2",
+     "set": "video",
+     "sim": 0.6836692245220617,
+     "wer": 0.0,
+     "dur": 12.32,
+     "wps": 3.49025974025974,
+     "asr": "I would often open a new terminal window for a quick task and either take a bunch of time to pick the right starting directory or lose track of where I opened which sessions if I wanted to come back to them later."
+    },
+    {
+     "id": "S2-1",
+     "set": "video",
+     "sim": 0.7383157020474096,
+     "wer": 0.0,
+     "dur": 13.12,
+     "wps": 2.8963414634146343,
+     "asr": "Duo brings all the tools you need together into a single window: a pane for managing files and projects, a terminal or chat view for working with Claude, and a flexible editor for viewing and working with files."
+    },
+    {
+     "id": "S3-1",
+     "set": "video",
+     "sim": 0.709600670662628,
+     "wer": 0.045454545454545456,
+     "dur": 6.4,
+     "wps": 3.4375,
+     "asr": "The first time you open Duo, you'll see all of your previous Claud Code sessions and you can resume any of them."
+    },
+    {
+     "id": "S3-2",
+     "set": "video",
+     "sim": 0.71650925888333,
+     "wer": 0.0,
+     "dur": 4.0,
+     "wps": 3.0,
+     "asr": "Duo also shows you any sessions that are waiting for your input."
+    },
+    {
+     "id": "S4-1",
+     "set": "video",
+     "sim": 0.6612840377175916,
+     "wer": 0.0,
+     "dur": 4.64,
+     "wps": 3.6637931034482762,
+     "asr": "When you click a Claude Code session, it resumes right where you left off in the terminal."
+    },
+    {
+     "id": "S4-2",
+     "set": "video",
+     "sim": 0.6742828186268371,
+     "wer": 0.0,
+     "dur": 10.4,
+     "wps": 3.0769230769230766,
+     "asr": "Duo helps you keep track of many sessions at once. Close one and come back to it later, or archive or delete the ones you're done with to cut down on clutter."
+    },
+    {
+     "id": "S5-1",
+     "set": "video",
+     "sim": 0.6883521896664452,
+     "wer": 0.1111111111111111,
+     "dur": 3.68,
+     "wps": 2.4456521739130435,
+     "asr": "The terminal runs the full Cloud Code terminal interface."
+    },
+    {
+     "id": "S6-1",
+     "set": "video",
+     "sim": 0.7427055002635601,
+     "wer": 0.0,
+     "dur": 8.96,
+     "wps": 3.4598214285714284,
+     "asr": "If you prefer something tidier, Duo also has a chat mode which folds the steps Claude takes along the way, like tool calls and file edits into rows you can open."
+    },
+    {
+     "id": "S6-2",
+     "set": "video",
+     "sim": 0.7044259722470687,
+     "wer": 0.0,
+     "dur": 9.28,
+     "wps": 3.2327586206896552,
+     "asr": "Writing is easier in chat mode too. Click and drag to select, use the Mac shortcuts you already know, and see a preview of any image or text you paste."
+    },
+    {
+     "id": "S6-3",
+     "set": "video",
+     "sim": 0.6764838158232627,
+     "wer": 0.0,
+     "dur": 6.24,
+     "wps": 2.0833333333333335,
+     "asr": "Most slash commands, like skill invocations and model pickers, work in chat mode."
+    }
+   ]
+  },
+  "v2-300": {
+   "sim_heldout": 0.657326089819133,
+   "sim_video": 0.6972801380340018,
+   "sim_same_line": 0.6197948088284668,
+   "wer": 0.017385814668423365,
+   "wps": 2.8667631600266827,
+   "n": 25,
+   "lines": [
+    {
+     "id": "H1-1",
+     "set": "heldout",
+     "sim": 0.6081565689544072,
+     "wer": 0.0,
+     "dur": 3.84,
+     "wps": 2.8645833333333335,
+     "asr": "Here's a project I've been working on for a few weeks.",
+     "sim_same_line": 0.5914691374717597
+    },
+    {
+     "id": "H1-2",
+     "set": "heldout",
+     "sim": 0.6469431940071251,
+     "wer": 0.0,
+     "dur": 4.48,
+     "wps": 3.7946428571428568,
+     "asr": "On the left are its files, and the sessions I've run in it are in the middle.",
+     "sim_same_line": 0.6124452599805271
+    },
+    {
+     "id": "H1-3",
+     "set": "heldout",
+     "sim": 0.6422487727071549,
+     "wer": 0.0,
+     "dur": 4.16,
+     "wps": 3.125,
+     "asr": "This one finished overnight so it's waiting for me to take a look.",
+     "sim_same_line": 0.6262603741977164
+    },
+    {
+     "id": "H1-4",
+     "set": "heldout",
+     "sim": 0.6359441829003438,
+     "wer": 0.0,
+     "dur": 3.84,
+     "wps": 3.125,
+     "asr": "I'll open its notes on the right and read what it changed.",
+     "sim_same_line": 0.5191035930295517
+    },
+    {
+     "id": "H1-5",
+     "set": "heldout",
+     "sim": 0.6704586431878139,
+     "wer": 0.0,
+     "dur": 5.92,
+     "wps": 2.5337837837837838,
+     "asr": "Everything looks good, so I'll archive the session and move on to the next one.",
+     "sim_same_line": 0.6300447338197617
+    },
+    {
+     "id": "H1-6",
+     "set": "heldout",
+     "sim": 0.5866173338137829,
+     "wer": 0.0,
+     "dur": 4.48,
+     "wps": 2.901785714285714,
+     "asr": "If I need it again later, it's one click away in the archive.",
+     "sim_same_line": 0.6238561357184811
+    },
+    {
+     "id": "H2-1",
+     "set": "heldout",
+     "sim": 0.7260328548080388,
+     "wer": 0.0,
+     "dur": 4.64,
+     "wps": 2.1551724137931036,
+     "asr": "Let's start a new session in the Checkout Redesign project.",
+     "sim_same_line": 0.6629908310114735
+    },
+    {
+     "id": "H2-2",
+     "set": "heldout",
+     "sim": 0.6776839443125608,
+     "wer": 0.0,
+     "dur": 5.28,
+     "wps": 2.2727272727272725,
+     "asr": "Claude reads the PRD, asks two quick questions, and gets to work.",
+     "sim_same_line": 0.668515158488987
+    },
+    {
+     "id": "H2-3",
+     "set": "heldout",
+     "sim": 0.6922338284157636,
+     "wer": 0.0,
+     "dur": 4.16,
+     "wps": 3.125,
+     "asr": "While it runs, I can switch to another project without losing my place.",
+     "sim_same_line": 0.6466745644552029
+    },
+    {
+     "id": "H2-4",
+     "set": "heldout",
+     "sim": 0.6936978261026652,
+     "wer": 0.0625,
+     "dur": 5.6,
+     "wps": 2.857142857142857,
+     "asr": "When it's done, the session lands and needs you with a short summary of what changed.",
+     "sim_same_line": 0.672018413499869
+    },
+    {
+     "id": "H2-5",
+     "set": "heldout",
+     "sim": 0.6490220985720975,
+     "wer": 0.0,
+     "dur": 5.12,
+     "wps": 2.5390625,
+     "asr": "I open the edited file on the right, and every change is highlighted.",
+     "sim_same_line": 0.648337933147832
+    },
+    {
+     "id": "H2-6",
+     "set": "heldout",
+     "sim": 0.6734386194475926,
+     "wer": 0.0,
+     "dur": 4.96,
+     "wps": 3.024193548387097,
+     "asr": "If something looks wrong, I just say so in the chat, and Claude fixes it.",
+     "sim_same_line": 0.5777660531423152
+    },
+    {
+     "id": "H2-7",
+     "set": "heldout",
+     "sim": 0.6427613004193823,
+     "wer": 0.0,
+     "dur": 4.64,
+     "wps": 1.9396551724137931,
+     "asr": "That's the whole loop, ask, check, and keep going.",
+     "sim_same_line": 0.577850326806593
+    },
+    {
+     "id": "S0-1",
+     "set": "video",
+     "sim": 0.726212544234524,
+     "wer": 0.17391304347826086,
+     "dur": 8.16,
+     "wps": 2.818627450980392,
+     "asr": "Duo is a desktop client for the cloud code CLI that makes it easier to stay organized and get work done."
+    },
+    {
+     "id": "S1-1",
+     "set": "video",
+     "sim": 0.6596499767682612,
+     "wer": 0.041666666666666664,
+     "dur": 9.28,
+     "wps": 2.586206896551724,
+     "asr": "I found that when I was working with clawed code, I would usually be juggling multiple terminals, finder windows, text editors, and browser tabs."
+    },
+    {
+     "id": "S1-2",
+     "set": "video",
+     "sim": 0.66919032947951,
+     "wer": 0.0,
+     "dur": 12.0,
+     "wps": 3.5833333333333335,
+     "asr": "I would often open a new terminal window for a quick task and either take a bunch of time to pick the right starting directory or lose track of where I opened which sessions if I wanted to come back to them later."
+    },
+    {
+     "id": "S2-1",
+     "set": "video",
+     "sim": 0.7164202723293591,
+     "wer": 0.0,
+     "dur": 12.96,
+     "wps": 2.9320987654320985,
+     "asr": "Duo brings all the tools you need together into a single window: a pane for managing files and projects, a terminal or chat view for working with Claude, and a flexible editor for viewing and working with files."
+    },
+    {
+     "id": "S3-1",
+     "set": "video",
+     "sim": 0.7239932472160966,
+     "wer": 0.045454545454545456,
+     "dur": 6.4,
+     "wps": 3.4375,
+     "asr": "The first time you open Duo, you'll see all of your previous Claud Code sessions, and you can resume any of them."
+    },
+    {
+     "id": "S3-2",
+     "set": "video",
+     "sim": 0.6794926641111283,
+     "wer": 0.0,
+     "dur": 4.32,
+     "wps": 2.7777777777777777,
+     "asr": "Duo also shows you any sessions that are waiting for your input."
+    },
+    {
+     "id": "S4-1",
+     "set": "video",
+     "sim": 0.6394616804183745,
+     "wer": 0.0,
+     "dur": 4.64,
+     "wps": 3.6637931034482762,
+     "asr": "When you click a Claude Code session, it resumes right where you left off in the terminal."
+    },
+    {
+     "id": "S4-2",
+     "set": "video",
+     "sim": 0.7091820487598536,
+     "wer": 0.0,
+     "dur": 10.24,
+     "wps": 3.125,
+     "asr": "Duo helps you keep track of many sessions at once, close one and come back to it later, or archive or delete the ones you're done with to cut down on clutter."
+    },
+    {
+     "id": "S5-1",
+     "set": "video",
+     "sim": 0.6786567359927822,
+     "wer": 0.1111111111111111,
+     "dur": 3.84,
+     "wps": 2.34375,
+     "asr": "The terminal runs the full Cloud Code terminal interface."
+    },
+    {
+     "id": "S6-1",
+     "set": "video",
+     "sim": 0.7448744143392891,
+     "wer": 0.0,
+     "dur": 10.08,
+     "wps": 3.0753968253968256,
+     "asr": "If you prefer something tidier, Duo also has a chat mode which folds the steps Claude takes along the way, like tool calls and file edits into rows you can open."
+    },
+    {
+     "id": "S6-2",
+     "set": "video",
+     "sim": 0.7134132477595666,
+     "wer": 0.0,
+     "dur": 10.24,
+     "wps": 2.9296875,
+     "asr": "Writing is easier in chat mode, too. Click and drag to select, use the Mac shortcuts you already know, and see a preview of any image or text you paste."
+    },
+    {
+     "id": "S6-3",
+     "set": "video",
+     "sim": 0.7068144949992752,
+     "wer": 0.0,
+     "dur": 6.08,
+     "wps": 2.138157894736842,
+     "asr": "Most slash commands, like skill invocations and model pickers, work in chat mode."
+    }
+   ]
+  },
+  "v2-400": {
+   "sim_heldout": 0.6412252090118553,
+   "sim_video": 0.7056302059188085,
+   "sim_same_line": 0.6091442897928947,
+   "wer": 0.017385814668423365,
+   "wps": 2.863922240828454,
+   "n": 25,
+   "lines": [
+    {
+     "id": "H1-1",
+     "set": "heldout",
+     "sim": 0.5450769338425436,
+     "wer": 0.0,
+     "dur": 5.12,
+     "wps": 2.1484375,
+     "asr": "Here's a project I've been working on for a few weeks.",
+     "sim_same_line": 0.5295656961194604
+    },
+    {
+     "id": "H1-2",
+     "set": "heldout",
+     "sim": 0.6227837134070352,
+     "wer": 0.0,
+     "dur": 4.8,
+     "wps": 3.541666666666667,
+     "asr": "On the left are its files and the sessions I've run in it are in the middle.",
+     "sim_same_line": 0.5797492358833866
+    },
+    {
+     "id": "H1-3",
+     "set": "heldout",
+     "sim": 0.6413148777437766,
+     "wer": 0.0,
+     "dur": 4.16,
+     "wps": 3.125,
+     "asr": "This one finished overnight so it's waiting for me to take a look.",
+     "sim_same_line": 0.6245193431998635
+    },
+    {
+     "id": "H1-4",
+     "set": "heldout",
+     "sim": 0.559431608713828,
+     "wer": 0.0,
+     "dur": 3.52,
+     "wps": 3.409090909090909,
+     "asr": "I'll open its notes on the right and read what it changed.",
+     "sim_same_line": 0.5285348944898403
+    },
+    {
+     "id": "H1-5",
+     "set": "heldout",
+     "sim": 0.604617233827053,
+     "wer": 0.0,
+     "dur": 5.76,
+     "wps": 2.604166666666667,
+     "asr": "Everything looks good, so I'll archive the session and move on to the next one.",
+     "sim_same_line": 0.5965844737791437
+    },
+    {
+     "id": "H1-6",
+     "set": "heldout",
+     "sim": 0.6458487990511629,
+     "wer": 0.0,
+     "dur": 3.84,
+     "wps": 3.385416666666667,
+     "asr": "If I need it again later, it's one click away in the archive.",
+     "sim_same_line": 0.6759147745032444
+    },
+    {
+     "id": "H2-1",
+     "set": "heldout",
+     "sim": 0.6668173372023846,
+     "wer": 0.0,
+     "dur": 4.64,
+     "wps": 2.1551724137931036,
+     "asr": "Let's start a new session in the Checkout Redesign project.",
+     "sim_same_line": 0.5924881364173477
+    },
+    {
+     "id": "H2-2",
+     "set": "heldout",
+     "sim": 0.673091930347214,
+     "wer": 0.0,
+     "dur": 5.28,
+     "wps": 2.2727272727272725,
+     "asr": "Claude reads the PRD, asks two quick questions, and gets to work.",
+     "sim_same_line": 0.6678442676893397
+    },
+    {
+     "id": "H2-3",
+     "set": "heldout",
+     "sim": 0.6790798282991842,
+     "wer": 0.0,
+     "dur": 4.16,
+     "wps": 3.125,
+     "asr": "While it runs, I can switch to another project without losing my place.",
+     "sim_same_line": 0.6327518280842699
+    },
+    {
+     "id": "H2-4",
+     "set": "heldout",
+     "sim": 0.7358449372599561,
+     "wer": 0.0625,
+     "dur": 5.92,
+     "wps": 2.7027027027027026,
+     "asr": "When it's done, the session lands and needs you with a short summary of what changed.",
+     "sim_same_line": 0.6976754886950606
+    },
+    {
+     "id": "H2-5",
+     "set": "heldout",
+     "sim": 0.6562292256412972,
+     "wer": 0.0,
+     "dur": 5.12,
+     "wps": 2.5390625,
+     "asr": "I open the edited file on the right, and every change is highlighted.",
+     "sim_same_line": 0.6552946249979125
+    },
+    {
+     "id": "H2-6",
+     "set": "heldout",
+     "sim": 0.6644084990170488,
+     "wer": 0.0,
+     "dur": 4.8,
+     "wps": 3.125,
+     "asr": "If something looks wrong, I just say so in the chat and Claude fixes it.",
+     "sim_same_line": 0.5635870128730242
+    },
+    {
+     "id": "H2-7",
+     "set": "heldout",
+     "sim": 0.6413827928016343,
+     "wer": 0.0,
+     "dur": 4.64,
+     "wps": 1.9396551724137931,
+     "asr": "That's the whole loop: ask, check, and keep going.",
+     "sim_same_line": 0.574365990575738
+    },
+    {
+     "id": "S0-1",
+     "set": "video",
+     "sim": 0.7326022231594673,
+     "wer": 0.17391304347826086,
+     "dur": 8.0,
+     "wps": 2.875,
+     "asr": "Duo is a desktop client for the cloud code CLI that makes it easier to stay organized and get work done."
+    },
+    {
+     "id": "S1-1",
+     "set": "video",
+     "sim": 0.65495309804143,
+     "wer": 0.041666666666666664,
+     "dur": 8.8,
+     "wps": 2.727272727272727,
+     "asr": "I found that when I was working with clawed code, I would usually be juggling multiple terminals, finder windows, text editors, and browser tabs."
+    },
+    {
+     "id": "S1-2",
+     "set": "video",
+     "sim": 0.6643078706994522,
+     "wer": 0.0,
+     "dur": 12.0,
+     "wps": 3.5833333333333335,
+     "asr": "I would often open a new terminal window for a quick task and either take a bunch of time to pick the right starting directory or lose track of where I opened which sessions if I wanted to come back to them later."
+    },
+    {
+     "id": "S2-1",
+     "set": "video",
+     "sim": 0.734851611640519,
+     "wer": 0.0,
+     "dur": 13.12,
+     "wps": 2.8963414634146343,
+     "asr": "Duo brings all the tools you need together into a single window: a pane for managing files and projects, a terminal or chat view for working with Claude, and a flexible editor for viewing and working with files."
+    },
+    {
+     "id": "S3-1",
+     "set": "video",
+     "sim": 0.7224447405674796,
+     "wer": 0.045454545454545456,
+     "dur": 6.4,
+     "wps": 3.4375,
+     "asr": "The first time you open Duo, you'll see all of your previous Claud Code sessions, and you can resume any of them."
+    },
+    {
+     "id": "S3-2",
+     "set": "video",
+     "sim": 0.6989053221806178,
+     "wer": 0.0,
+     "dur": 4.32,
+     "wps": 2.7777777777777777,
+     "asr": "Duo also shows you any sessions that are waiting for your input."
+    },
+    {
+     "id": "S4-1",
+     "set": "video",
+     "sim": 0.6486736675132809,
+     "wer": 0.0,
+     "dur": 4.64,
+     "wps": 3.6637931034482762,
+     "asr": "When you click a Claude Code session, it resumes right where you left off in the terminal."
+    },
+    {
+     "id": "S4-2",
+     "set": "video",
+     "sim": 0.7191930060821764,
+     "wer": 0.0,
+     "dur": 10.24,
+     "wps": 3.125,
+     "asr": "Duo helps you keep track of many sessions at once, close one and come back to it later, or archive or delete the ones you're done with to cut down on clutter."
+    },
+    {
+     "id": "S5-1",
+     "set": "video",
+     "sim": 0.687275215927413,
+     "wer": 0.1111111111111111,
+     "dur": 3.84,
+     "wps": 2.34375,
+     "asr": "The terminal runs the full Cloud Code terminal interface."
+    },
+    {
+     "id": "S6-1",
+     "set": "video",
+     "sim": 0.7617196588579336,
+     "wer": 0.0,
+     "dur": 10.24,
+     "wps": 3.02734375,
+     "asr": "If you prefer something tidier, Duo also has a chat mode which folds the steps Claude takes along the way, like tool calls and file edits, into rows you can open."
+    },
+    {
+     "id": "S6-2",
+     "set": "video",
+     "sim": 0.7373153362962925,
+     "wer": 0.0,
+     "dur": 10.24,
+     "wps": 2.9296875,
+     "asr": "Writing is easier in chat mode, too. Click and drag to select, use the Mac shortcuts you already know, and see a preview of any image or text you paste."
+    },
+    {
+     "id": "S6-3",
+     "set": "video",
+     "sim": 0.7053207200596399,
+     "wer": 0.0,
+     "dur": 6.08,
+     "wps": 2.138157894736842,
+     "asr": "Most slash commands, like skill invocations and model pickers, work in chat mode."
+    }
+   ]
+  }
+ }
+}

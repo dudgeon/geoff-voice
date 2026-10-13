@@ -1,0 +1,57 @@
+{
+  "name": "geoff-voxcpm2-v2",
+  "version": 2,
+  "engine": "voxcpm2",
+  "description": "Geoff Dudgeon's voice: VoxCPM2 with a LoRA fine-tuned on 10.5 minutes of his takes (T01-T12), step 200 of 400.",
+  "base": {
+    "hf_repo": "openbmb/VoxCPM2",
+    "revision": "32279effe8c19989596f05d353d1447f51d9e915"
+  },
+  "lora": ".",
+  "ref_wav": "reference.wav",
+  "ref_text_file": "reference.txt",
+  "seed": 0,
+  "tempo": 1,
+  "trained": {
+    "date": "2026-10-13",
+    "takes": [
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05",
+      "T06",
+      "T07",
+      "T08",
+      "T09",
+      "T10",
+      "T11",
+      "T12"
+    ],
+    "clips": 153,
+    "minutes": 10.5,
+    "recipe": "train/lora.yaml",
+    "step": 200,
+    "of_steps": 400,
+    "hardware": "Mac mini, 32 GB, MPS fp32, 7 s/step"
+  },
+  "eval": {
+    "date": "2026-10-13",
+    "set": "25 lines: 13 held-out text (H1, H2, recorded), 12 Duo video lines",
+    "reference": "Geoff's real H1/H2 recordings (13 clips); not comparable with v1's 2026-10-12 numbers, which used training clips",
+    "speaker_similarity_held_out": 0.662,
+    "speaker_similarity_video": 0.696,
+    "speaker_similarity_same_line": 0.628,
+    "real_vs_real_ceiling": 0.852,
+    "wer_percent": 1.4,
+    "words_per_second": 2.93,
+    "v1_same_run": {
+      "speaker_similarity_held_out": 0.649,
+      "speaker_similarity_video": 0.685,
+      "speaker_similarity_same_line": 0.619,
+      "wer_percent": 1.8
+    },
+    "details": "eval/RESULTS.md"
+  },
+  "note": "Spellings a caller wants said differently (--said) are the caller's own, not part of the voice."
+}
