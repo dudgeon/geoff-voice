@@ -12,7 +12,8 @@ The voice is a folder (voices/geoff-voxcpm2: voice.json, lora_weights.safetensor
 reference.txt). --voice or $GEOFF_VOICE picks another. --ref-wav, --ref-text and --lora override the folder's, which is
 how a caller that keeps its own copy (duo-v2's video build) drives it; `--lora none` is plain zero-shot cloning.
 --said maps written words to how they should be spelled for the voice (JSON object or file): it is the caller's, not the
-voice's. --tempo applies ffmpeg atempo (pitch unchanged); the untouched take is kept as <id>.raw.wav.
+voice's. --tempo applies ffmpeg atempo (pitch unchanged); the untouched take is kept as <id>.raw.wav. --trim-head MS cuts the quiet
+lead-in (0.3-0.9 s of room tone, sometimes a breath) down to MS before the first speech, faded in.
 
 VoxCPM2 itself lives in $GEOFF_VOICE_MODELS/VoxCPM2 (default ~/Library/Caches/geoff-voice/models); ./setup.sh fetches it.
 Heavy: one model load (~10 s) and about 1.4x real time per line. If another job shares this Mac's GPU, take its lock first.
@@ -23,6 +24,28 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_VOICE = ROOT / "voices" / "geoff-voxcpm2"
 MODELS = Path(os.environ.get("GEOFF_VOICE_MODELS", Path.home() / "Library/Caches/geoff-voice/models"))
+
+
+def trim_head(wav, sr, lead_ms, thresh_db=-36.0):
+    """Cut the quiet lead-in (room tone, a breath) off the front of a line: keep `lead_ms` of it before the first 10 ms frame
+    whose RMS is above `thresh_db` dBFS (speech jumps to about -25; the lead-in sits at -45 or lower), fading that bit in over
+    its length so nothing starts with a click. A line with no such frame is returned unchanged."""
+    import numpy as np
+    w = np.asarray(wav, dtype=np.float32)
+    fr = max(int(sr * 0.01), 1)
+    n = len(w) // fr
+    if n == 0:
+        return w
+    rms = np.sqrt((w[: n * fr].reshape(n, fr) ** 2).mean(axis=1))
+    loud = np.nonzero(rms > 10 ** (thresh_db / 20))[0]
+    if loud.size == 0:
+        return w
+    start = max(int(loud[0] * fr - sr * lead_ms / 1000), 0)
+    out = w[start:].copy()
+    k = min(int(sr * lead_ms / 1000), len(out))
+    if k:
+        out[:k] *= np.linspace(0.0, 1.0, k, dtype=np.float32)
+    return out
 
 
 def die(msg):
@@ -68,6 +91,8 @@ def main(argv=None):
     ap.add_argument("--model-dir", default="", help="VoxCPM2 weights folder (default $GEOFF_VOICE_MODELS/VoxCPM2)")
     ap.add_argument("--mode", choices=["ultimate", "reference"], default="ultimate",
                     help="ultimate = prompt audio+text continuation AND isolated reference (best similarity); reference = isolated reference only")
+    ap.add_argument("--trim-head", type=int, default=None, metavar="MS",
+                    help="cut the quiet lead-in off each line, keeping MS (e.g. 120) of it, faded in; off by default (the untrimmed take is kept as <id>.untrimmed.wav)")
     ap.add_argument("--device", default="mps")
     ap.add_argument("--cfg", type=float, default=2.0)
     ap.add_argument("--steps", type=int, default=10, help="diffusion timesteps")
@@ -140,6 +165,9 @@ def main(argv=None):
         dt = time.time() - t
         dur = len(wav) / sr
         dest = out / f"{lid}.wav"
+        if a.trim_head is not None:
+            sf.write(out / f"{lid}.untrimmed.wav", np.asarray(wav, dtype=np.float32), sr, subtype="PCM_16")
+            wav = trim_head(wav, sr, a.trim_head)
         sf.write(dest, np.asarray(wav, dtype=np.float32), sr, subtype="PCM_16")
         if tempo != 1:
             raw = out / f"{lid}.raw.wav"
