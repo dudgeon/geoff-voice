@@ -1,5 +1,10 @@
 {
   "_note": "Base models geoff-voice needs. tools/fetch_models.py (called by setup.sh) downloads each at `revision` and checks every file's sha256. Weights are never in the repo. Licences: VoxCPM2 Apache-2.0; ECAPA Apache-2.0; Parakeet CC-BY-4.0.",
+  "release": {
+    "repo": "dudgeon/geoff-voice",
+    "tag": "models-v1",
+    "_note": "setup.sh fetches every model below from this release (tools/release_models.sh publishes it), so nothing comes from Hugging Face. Same files, checked against the same sha256s."
+  },
   "models": {
     "VoxCPM2": {
       "hf_repo": "openbmb/VoxCPM2",

@@ -1,18 +1,24 @@
 #!/bin/bash
 # Set up geoff-voice on this Mac: a Python 3.12 venv from pinned requirements, and VoxCPM2 at the pinned revision.
+# Models come from this repository's own release, so Hugging Face is never needed (--hugging-face uses it instead).
 #   ./setup.sh                 speak + train: .venv, and VoxCPM2 in $GEOFF_VOICE_MODELS
 #   ./setup.sh --eval          also the take checker and the scorer: .venv-eval, Parakeet ASR, the ECAPA speaker model
+#   ./setup.sh --hugging-face  download the models from Hugging Face instead of this repository's release
 #   ./setup.sh --from DIR      clone models already on this Mac (DIR/VoxCPM2, ...) with `cp -c` instead of downloading
 # Idempotent: a finished step is skipped, and a finished setup never touches the network.
 # Models go to ${GEOFF_VOICE_MODELS:-~/Library/Caches/geoff-voice/models} (4.6 GB for VoxCPM2). Needs Apple silicon and uv.
 set -eu
 root="$(cd -P "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# Homebrew's folders, in case this shell doesn't have them on its PATH (a non-login shell, or an agent's).
+for d in /opt/homebrew/bin /usr/local/bin; do [ -d "$d" ] && case ":$PATH:" in *":$d:"*) ;; *) PATH="$PATH:$d" ;; esac; done
+export PATH
 models="${GEOFF_VOICE_MODELS:-$HOME/Library/Caches/geoff-voice/models}"
-eval_too=0; from="${GEOFF_VOICE_MODELS_FROM:-}"
+eval_too=0; hf=(); from="${GEOFF_VOICE_MODELS_FROM:-}"
 while [ $# -gt 0 ]; do case $1 in
   --eval) eval_too=1; shift;;
+  --hugging-face) hf=(--hugging-face); shift;;
   --from) from="${2:?--from needs a folder}"; shift 2;;
-  -h|--help) sed -n 2,8p "$0" | sed 's/^# \{0,1\}//'; exit 0;;
+  -h|--help) sed -n 2,10p "$0" | sed 's/^# \{0,1\}//'; exit 0;;
   *) echo "setup: unknown option $1 (see ./setup.sh --help)" >&2; exit 2;; esac; done
 
 [ "$(uname -m)" = arm64 ] || echo "setup: warning: this is not Apple silicon; speak uses the MPS GPU and won't work here" >&2
@@ -31,7 +37,7 @@ venv() {  # venv <dir> <requirements file>: make or refresh a venv only when its
 }
 
 venv .venv requirements/voxcpm.txt
-args=(--models "$models"); [ -n "$from" ] && args+=(--from "$from")
+args=(--models "$models" ${hf[@]+"${hf[@]}"}); [ -n "$from" ] && args+=(--from "$from")
 "$root/.venv/bin/python" -I "$root/tools/fetch_models.py" "${args[@]}" --set voxcpm2
 if [ "$eval_too" = 1 ]; then
   venv .venv-eval requirements/eval.txt

@@ -25,7 +25,7 @@ cd ~/repos/geoff-voice
 ./setup.sh
 ```
 
-`setup.sh` makes `.venv` (Python 3.12, `requirements/voxcpm.txt`, every version pinned) and fetches `openbmb/VoxCPM2` at the pinned revision into `${GEOFF_VOICE_MODELS:-~/Library/Caches/geoff-voice/models}/VoxCPM2`, checking each file's sha256 against `models.lock.json`. It is idempotent, and once it has finished it never touches the network. The first fetch downloads 4.6 GB.
+`setup.sh` makes `.venv` (Python 3.12, `requirements/voxcpm.txt`, every version pinned) and fetches `openbmb/VoxCPM2` at the pinned revision, from this repository's own `models-v1` release so Hugging Face is never needed, into `${GEOFF_VOICE_MODELS:-~/Library/Caches/geoff-voice/models}/VoxCPM2`, checking each file's sha256 against `models.lock.json`. It is idempotent, and once it has finished it never touches the network. The first fetch downloads 4.6 GB.
 
 - On a Mac that already has VoxCPM2 somewhere: `./setup.sh --from <folder containing VoxCPM2>` clones it with `cp -c` (APFS copy-on-write: no download, no extra disk).
 - For the take checker and the scorer too: `./setup.sh --eval` (a second venv, plus the Parakeet ASR and ECAPA models).
