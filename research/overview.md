@@ -4,7 +4,7 @@
 
 **Recommendation:** fine-tune Qwen3-TTS 1.7B-Base with Qwen's own speaker-SFT recipe, patched for PyTorch MPS, and judge it against two zero-shot baselines (Qwen3-TTS cloning, which is today's pipeline, and VoxCPM2). If time remains, run a VoxCPM2 LoRA as the second fine-tune. Everything is Apache-2.0, so a public video is fine. One caveat: Baseten's 2026-07 write-up found that a Qwen3-TTS fine-tune did not clearly beat zero-shot cloning. The evaluation decides that, not hope.
 
-Details and sources: `research/qwen3-tts.md`, `research/survey-a.md`, `research/survey-b.md`. Hour estimates are guesses until the smoke test measures them.
+Details and sources: `research/qwen3-tts.md (removed from the tree; in git history)`, `research/survey-a.md`, `research/survey-b.md`. Hour estimates are guesses until the smoke test measures them.
 
 ## Candidates
 
