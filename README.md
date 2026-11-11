@@ -4,7 +4,40 @@ Geoff's voice as a tool: text in, WAVs out. A fine-tuned VoxCPM2 text-to-speech 
 
 **Private.** This repository holds Geoff's voice weights, his reference clip and his recordings. Keep it private; see `CONSENT.md`.
 
+## Quickstart: a new Mac, from a ZIP
+
+On the repository's GitHub page click **Code**, then **Download ZIP**. Unzip it (double-click), open Terminal and run:
+
+```sh
+cd ~/Downloads/geoff-voice-main
+bash quickstart.sh
 ```
+
+To hear a phrase of your own: `bash quickstart.sh "Any phrase you like."`
+
+It does four things, and says what it is doing at each step:
+
+1. **Checks the Mac**: Apple silicon, 24 GB of memory or more (speaking uses about 13 GB of GPU memory), about 14 GB of free disk, and `uv`, `ffmpeg` and `curl` (if one is missing: `brew install uv ffmpeg`).
+2. **Installs**: two Python environments from PyPI (about 3 GB, inside this folder), and three base models (about 7.5 GB, in `~/Library/Caches/geoff-voice/models`), each file checked against the sha256 in `models.lock.json`. The first run takes roughly 10 to 20 minutes, depending on the connection; later runs skip what is there.
+3. **Speaks one phrase** in Geoff's voice (`voices/geoff-voxcpm2-v2`, which is in the ZIP), with Hugging Face switched off.
+4. **Checks the clip** the way the eval does: Parakeet's transcript against the phrase (word error rate), and ECAPA speaker similarity to Geoff's real held-out recordings. Then it plays the clip.
+
+**Where the models come from.** Never Hugging Face. With a GitHub login on this Mac (`gh auth login`, `GH_TOKEN`, or git's stored login), from this repository's private `models-v1` release. Without one, which is usual for a ZIP, from the public `models-1` release of `dudgeon/explainer-kit`: the same files at the same revisions, checked against the same sha256s. Only the three models below are downloaded:
+
+| Model | What it does here | Size |
+|---|---|---|
+| VoxCPM2 (OpenBMB) | generates the speech; the LoRA in `voices/` makes it Geoff | 4.96 GB |
+| Parakeet TDT 0.6B v3 (NVIDIA) | speech check: what the clip actually says | 2.51 GB |
+| ECAPA-TDNN (SpeechBrain) | how close the clip sounds to Geoff's real recordings | 0.08 GB |
+
+No Qwen model is in this repository, its release, or anything the quickstart downloads.
+
+**Behind a company network.** Python packages come through `uv`: point it at your package mirror with `UV_DEFAULT_INDEX=<url>`, and set `UV_NATIVE_TLS=1` if your network re-signs HTTPS (it then trusts the Mac's own certificates). The models come with `curl`, which already uses the Mac's certificates and proxy settings. uv also downloads Python 3.12 itself; `UV_PYTHON_INSTALL_MIRROR` points that at a mirror.
+
+## What's here
+
+```
+quickstart.sh                  set up and test end to end (above)
 bin/speak                      text -> Geoff's voice (the one entry point)
 voices/geoff-voxcpm2/          the voice: LoRA weights, reference clip, voice.json
 setup.sh                       venv + base model, pinned and checked
@@ -12,7 +45,7 @@ train/                         make a new version from new takes
 takes/ script/                 his recordings, the reading script, a manifest
 tools/                         take checker, repo check
 eval/                          speaker similarity + ASR scorer, results
-research/ archive/             how we got here; other engines (not the narrator)
+research/ archive/             how we got here; notes on other engines (not the narrator)
 ```
 
 ## Install

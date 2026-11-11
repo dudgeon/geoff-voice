@@ -1,6 +1,6 @@
 #!/bin/bash
 # Set up geoff-voice on this Mac: a Python 3.12 venv from pinned requirements, and VoxCPM2 at the pinned revision.
-# Models come from this repository's own release, so Hugging Face is never needed (--hugging-face uses it instead).
+# Models come from this repository's own release, or with no GitHub login from a public copy of the same files, so Hugging Face is never needed.
 #   ./setup.sh                 speak + train: .venv, and VoxCPM2 in $GEOFF_VOICE_MODELS
 #   ./setup.sh --eval          also the take checker and the scorer: .venv-eval, Parakeet ASR, the ECAPA speaker model
 #   ./setup.sh --hugging-face  download the models from Hugging Face instead of this repository's release
