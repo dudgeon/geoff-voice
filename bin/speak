@@ -7,4 +7,5 @@ while [ -L "$src" ]; do d="$(cd -P "$(dirname "$src")" && pwd)"; src="$(readlink
 root="$(cd -P "$(dirname "$src")/.." && pwd)"
 py="$root/.venv/bin/python"
 [ -x "$py" ] || { echo "speak: $root/.venv isn't there. Run $root/setup.sh first." >&2; exit 2; }
-exec env PYTORCH_ENABLE_MPS_FALLBACK=1 "$py" -I "$root/geoff_voice/speak.py" "$@"
+# .bin holds the vendored ffmpeg (setup.sh puts it there), for --tempo and --trim-head.
+exec env PATH="$root/.bin:$PATH" PYTORCH_ENABLE_MPS_FALLBACK=1 "$py" -I "$root/geoff_voice/speak.py" "$@"

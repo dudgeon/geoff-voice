@@ -9,7 +9,7 @@ import numpy as np, soundfile as sf
 
 ROOT = Path(__file__).resolve().parent.parent
 TAKES = ROOT / "takes"
-os.environ["PATH"] = "/opt/homebrew/bin:" + os.environ.get("PATH", "")
+os.environ["PATH"] = f"{Path(__file__).resolve().parents[1] / '.bin'}:/opt/homebrew/bin:" + os.environ.get("PATH", "")   # the vendored ffmpeg first
 MODEL = Path(os.environ.get("GEOFF_VOICE_MODELS", Path.home() / "Library/Caches/geoff-voice/models")) / "parakeet-tdt-0.6b-v3"   # ./setup.sh --eval fetches it
 PAD, LINE_WER_FLAG, TAKE_WER_REDO = 0.15, 0.15, 0.15
 

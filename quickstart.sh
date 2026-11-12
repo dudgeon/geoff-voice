@@ -2,8 +2,9 @@
 # Set up geoff-voice on this Mac and test it end to end: install, speak one phrase in Geoff's voice, check it, play it.
 #   bash quickstart.sh                        the default phrase
 #   bash quickstart.sh "Any phrase you like."
-# Works from a ZIP download (no git needed). The first run downloads about 7.5 GB of models and 3 GB of Python
-# packages; later runs skip what is already there. Generation and the check run offline.
+# Works from a ZIP download with no network at all: everything it needs is in vendor/ (Python, its packages, ffmpeg and
+# the models). Nothing needs installing first, not even Homebrew. The first run unpacks and checks about 8 GB, which takes
+# a few minutes; later runs skip what is already in place.
 set -eu
 root="$(cd -P "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$root"
@@ -22,16 +23,11 @@ echo "  memory: ${mem} GB"
 [ "$mem" -eq 0 ] || [ "$mem" -ge 24 ] || fail "speaking needs about 13 GB of GPU memory, so a 24 GB or larger Mac (this one has ${mem} GB)."
 free=$(df -g "$HOME" | awk 'NR==2 {print $4}')
 echo "  free disk: ${free} GB"
-[ "${free:-0}" -ge 14 ] || [ -f "$HOME/Library/Caches/geoff-voice/models/VoxCPM2/.geoff-voice-revision" ] || fail "needs about 14 GB free on this disk (models and Python packages)."
-missing=""
-command -v uv >/dev/null || missing="$missing uv"
-command -v ffmpeg >/dev/null || missing="$missing ffmpeg"
-command -v curl >/dev/null || missing="$missing curl"
-[ -z "$missing" ] || fail "install these first:$missing. With Homebrew (https://brew.sh): brew install$missing"
-echo "  uv, ffmpeg, curl: ok"
-[ -f "$voice/lora_weights.safetensors" ] || fail "$voice is missing from this copy; download the whole repository again."
+[ "${free:-0}" -ge 14 ] || [ -f "$HOME/Library/Caches/geoff-voice/models/VoxCPM2/.geoff-voice-revision" ] || fail "needs about 14 GB free on this disk for the unpacked models and Python packages (you can delete the ZIP once it is unzipped)."
+[ -f "$voice/lora_weights.safetensors" ] && [ -f vendor/manifest.json ] || fail "this copy is incomplete (no $voice or vendor/); download the whole repository again."
+echo "  everything needed is in this folder"
 
-step "2/4 Installing (Python packages from PyPI, models from GitHub releases; never Hugging Face)"
+step "2/4 Installing from this folder (no network: nothing is downloaded)"
 bash setup.sh --eval
 
 step "3/4 Speaking in Geoff's voice, offline"

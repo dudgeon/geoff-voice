@@ -9,6 +9,7 @@ import numpy as np, soundfile as sf
 from scipy.signal import resample_poly
 
 ROOT = Path(__file__).resolve().parent.parent
+os.environ["PATH"] = f"{ROOT / '.bin'}:" + os.environ.get("PATH", "")   # Parakeet shells out to ffmpeg: the vendored one
 sys.path.insert(0, str(ROOT / "tools"))
 from check_take import norm, MODEL as ASR_MODEL, best_window   # text normalisation shared with take checks
 SEG = ROOT / "takes" / "seg"

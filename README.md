@@ -6,7 +6,9 @@ Geoff's voice as a tool: text in, WAVs out. A fine-tuned VoxCPM2 text-to-speech 
 
 ## Quickstart: a new Mac, from a ZIP
 
-On the repository's GitHub page click **Code**, then **Download ZIP**. Unzip it (double-click), open Terminal and run:
+Everything this needs is in the repository itself (`vendor/`): a standalone Python, every Python package, `ffmpeg`, and the three models. So the ZIP is all you download. After that it uses **no network at all**: no Hugging Face, no PyPI, no Homebrew, no GitHub releases. Nothing needs installing first.
+
+On the repository's GitHub page click **Code**, then **Download ZIP** (about 8 GB). Unzip it (double-click), open Terminal and run:
 
 ```sh
 cd ~/Downloads/geoff-voice-main
@@ -17,12 +19,10 @@ To hear a phrase of your own: `bash quickstart.sh "Any phrase you like."`
 
 It does four things, and says what it is doing at each step:
 
-1. **Checks the Mac**: Apple silicon, 24 GB of memory or more (speaking uses about 13 GB of GPU memory), about 14 GB of free disk, and `uv`, `ffmpeg` and `curl` (if one is missing: `brew install uv ffmpeg`).
-2. **Installs**: two Python environments from PyPI (about 3 GB, inside this folder), and three base models (about 7.5 GB, in `~/Library/Caches/geoff-voice/models`), each file checked against the sha256 in `models.lock.json`. The first run takes roughly 10 to 20 minutes, depending on the connection; later runs skip what is there.
-3. **Speaks one phrase** in Geoff's voice (`voices/geoff-voxcpm2-v2`, which is in the ZIP), with Hugging Face switched off.
+1. **Checks the Mac**: Apple silicon, 24 GB of memory or more (speaking uses about 13 GB of GPU memory), and about 14 GB of free disk. Once it is unzipped you can delete the ZIP.
+2. **Installs from this folder**: joins the split files in `vendor/` and checks each against the sha256 in `vendor/manifest.json`; unpacks Python into `.python/`; makes the two Python environments from the bundled wheels (`pip --no-index`, so it never looks online); puts the models in `~/Library/Caches/geoff-voice/models`. It also clears macOS's "downloaded from the internet" mark on this folder, or macOS would refuse to run the bundled Python and `ffmpeg`. About two minutes; later runs skip what is in place.
+3. **Speaks one phrase** in Geoff's voice (`voices/geoff-voxcpm2-v2`).
 4. **Checks the clip** the way the eval does: Parakeet's transcript against the phrase (word error rate), and ECAPA speaker similarity to Geoff's real held-out recordings. Then it plays the clip.
-
-**Where the models come from.** Never Hugging Face. With a GitHub login on this Mac (`gh auth login`, `GH_TOKEN`, or git's stored login), from this repository's private `models-v1` release. Without one, which is usual for a ZIP, from the public `models-1` release of `dudgeon/explainer-kit`: the same files at the same revisions, checked against the same sha256s. Only the three models below are downloaded:
 
 | Model | What it does here | Size |
 |---|---|---|
@@ -30,14 +30,13 @@ It does four things, and says what it is doing at each step:
 | Parakeet TDT 0.6B v3 (NVIDIA) | speech check: what the clip actually says | 2.51 GB |
 | ECAPA-TDNN (SpeechBrain) | how close the clip sounds to Geoff's real recordings | 0.08 GB |
 
-No Qwen model is in this repository, its release, or anything the quickstart downloads.
-
-**Behind a company network.** Python packages come through `uv`: point it at your package mirror with `UV_DEFAULT_INDEX=<url>`, and set `UV_NATIVE_TLS=1` if your network re-signs HTTPS (it then trusts the Mac's own certificates). The models come with `curl`, which already uses the Mac's certificates and proxy settings. uv also downloads Python 3.12 itself; `UV_PYTHON_INSTALL_MIRROR` points that at a mirror.
+No Qwen model is in this repository. `vendor/README.md` lists every bundled piece, its source and its licence. `./setup.sh --download` is the old network install (uv, PyPI and a model release), for a Mac where that is easier.
 
 ## What's here
 
 ```
-quickstart.sh                  set up and test end to end (above)
+quickstart.sh                  set up and test end to end, offline (above)
+vendor/                        everything it needs to run: Python, wheels, ffmpeg, models
 bin/speak                      text -> Geoff's voice (the one entry point)
 voices/geoff-voxcpm2/          the voice: LoRA weights, reference clip, voice.json
 setup.sh                       venv + base model, pinned and checked
@@ -50,18 +49,18 @@ research/ archive/             how we got here; notes on other engines (not the 
 
 ## Install
 
-Needs an Apple-silicon Mac (the model runs on the MPS GPU), 32 GB of memory for comfort (speaking uses about 13 GB of GPU memory; training peaks near 18 GB), [uv](https://docs.astral.sh/uv/) (`brew install uv`), and ffmpeg for `--tempo` (`brew install ffmpeg`). About 5 GB of disk for the base model plus 3 GB for the venv.
+Needs an Apple-silicon Mac (the model runs on the MPS GPU) and 32 GB of memory for comfort (speaking uses about 13 GB of GPU memory; training peaks near 18 GB). Nothing else: no uv, no Homebrew, no network. About 12 GB of disk once set up.
 
 ```sh
-git clone git@github.com:dudgeon/geoff-voice.git ~/repos/geoff-voice   # private: needs your GitHub login
+git clone git@github.com:dudgeon/geoff-voice.git ~/repos/geoff-voice   # or Download ZIP (see Quickstart)
 cd ~/repos/geoff-voice
-./setup.sh
+./setup.sh            # add --eval for the take checker and the scorer
 ```
 
-`setup.sh` makes `.venv` (Python 3.12, `requirements/voxcpm.txt`, every version pinned) and fetches `openbmb/VoxCPM2` at the pinned revision, from this repository's own `models-v1` release so Hugging Face is never needed, into `${GEOFF_VOICE_MODELS:-~/Library/Caches/geoff-voice/models}/VoxCPM2`, checking each file's sha256 against `models.lock.json`. It is idempotent, and once it has finished it never touches the network. The first fetch downloads 4.6 GB.
+`setup.sh` builds everything from `vendor/`, offline: Python 3.12 into `.python/`, `.venv` (and with `--eval`, `.venv-eval`) from the bundled wheels with every version pinned, `ffmpeg` into `.bin/`, and the models into `${GEOFF_VOICE_MODELS:-~/Library/Caches/geoff-voice/models}`, checking every file's sha256 against `vendor/manifest.json`. It is idempotent.
 
-- On a Mac that already has VoxCPM2 somewhere: `./setup.sh --from <folder containing VoxCPM2>` clones it with `cp -c` (APFS copy-on-write: no download, no extra disk).
-- For the take checker and the scorer too: `./setup.sh --eval` (a second venv, plus the Parakeet ASR and ECAPA models).
+- `./setup.sh --download` is the old network install: uv and PyPI for the packages, models from this repository's `models-v1` release (`--hugging-face` for Hugging Face, `--from <folder>` to clone models already on this Mac).
+- Maintainers: after changing `requirements/` or `models.lock.json`, rebuild `vendor/` with `tools/vendor_all.py` (its docstring has the steps) and commit it.
 
 ## Speak
 

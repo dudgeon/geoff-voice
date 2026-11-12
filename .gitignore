@@ -1,11 +1,17 @@
 # Environments, models and scratch: made by setup.sh, never committed
 .venv/
 .venv-eval/
+# What setup.sh assembles from vendor/: the unpacked Python, the joined wheels, ffmpeg
+.python/
+.python-unpack/
+.vendor/
+.bin/
+out/
 __pycache__/
 .gpu.lock/
 .DS_Store
-models/
-data/
+/models/
+/data/
 runs/
 # Generated evaluation output (clips from every system, listening pages); eval/scores.json and RESULTS.md are kept
 eval/out/
