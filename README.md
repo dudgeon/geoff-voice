@@ -2,7 +2,7 @@
 
 Geoff's voice as a tool: text in, WAVs out. A fine-tuned VoxCPM2 text-to-speech model that runs locally on an Apple-silicon Mac, no network once it is set up. It is not part of any one project; Duo's intro video uses it, and anything else of Geoff's can.
 
-**Private.** This repository holds Geoff's voice weights, his reference clip and his recordings. Keep it private; see `CONSENT.md`.
+**Public since 2026-12-01 (see `CONSENT.md`).** This repository holds Geoff's voice weights, his reference clip and his recordings, in its files and its history. Anyone can read them. Do not add new voice material to it without Geoff's say-so, and do not put this repo's files into another project.
 
 **New to this repo (human or agent)?** Read `AGENTS.md` first: the rules, the one command to speak, and a map of the folders.
 
@@ -101,16 +101,16 @@ export GEOFF_VOICE_DIR=~/repos/geoff-voice
 - It prints progress on stderr and exits non-zero with a one-line reason if the voice, the base model or the reference clip is missing; `bin/speak` works from any directory and through a symlink.
 - From Python or Node, spawn it and read `timing.json`. Nothing needs importing, and the venv is the repo's own.
 - The GPU is shared: if other jobs use it, take their lock around the call (see "The GPU lock" below).
-- **Public repos must not contain the voice**, not the audio or weights nor the reference clip or voiced lines. Never add this repo as a submodule of a public repo: a public clone or CI cannot fetch it. Duo's video build reads `GEOFF_VOICE_DIR` (see `video/README.md` there).
+- **Don't put the voice in another public repo**: not the audio or weights, nor the reference clip or voiced lines. Never add this repo as a submodule of a public repo. Duo's video build reads `GEOFF_VOICE_DIR` (see `video/README.md` there).
 
 ## Narrate a video from another project
 
 For an agent building a video (or any narration) in a project that is not Duo. Nothing here depends on Duo.
 
-**1. Check you have access.** The repo is private and so is the voice; if you can't read it, you don't use it.
+**1. Check you have access.** The repo is public now, but the voice is Geoff's: use it only for his projects and as he has said. If the repo can't be read, you don't use it.
 
 ```sh
-gh repo view dudgeon/geoff-voice --json visibility,viewerPermission   # exits 0 and prints PRIVATE + your permission if you may
+gh repo view dudgeon/geoff-voice --json visibility,viewerPermission   # exits 0 and prints PUBLIC (or PRIVATE, if Geoff has locked it again) + your permission
 ```
 
 If it fails (not found, no login), don't ask for the weights or look for copies: narrate with your project's own house voice (any open TTS you are licensed to use) and say so.
@@ -150,7 +150,7 @@ Output: `build/voice/S1-1.wav` … (48 kHz mono) and `build/voice/timing.json` (
 
 **6. The GPU lock** (optional). Heavy jobs share one Mac's GPU. If your environment has a lock, put its directory in `$GPU_LOCK` and run your voicing under it: `GPU_LOCK=<dir> bin/with-gpu-lock <your name> bin/speak …`. The protocol is a `mkdir` mutex whose directory holds `owner` (`"<name> <pid>"`); a live owner is waited for and a dead one is cleared. With `GPU_LOCK` unset, `with-gpu-lock` just runs the command. `bin/speak` itself never locks (the caller may already hold the lock for a longer job). Don't remove a lock someone else holds.
 
-**7. What not to do.** Don't commit the WAVs you voiced with it to a public repo if the project is public and he hasn't said that's fine for this video (voiced lines are his voice); never copy `voices/` out of the checkout; never push to `dudgeon/geoff-voice` unless asked.
+**7. What not to do.** Don't commit the WAVs you voiced with it to a public repo if the project is public and he hasn't said that's fine for this video (voiced lines are his voice); never copy `voices/` out of the checkout; never push to `dudgeon/geoff-voice` unless asked. This repo is public, so a copy anyone clones is out of your hands.
 
 ## The GPU lock
 

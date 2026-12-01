@@ -4,8 +4,8 @@ This repo is Geoff's voice as a tool: text in, WAV files out. It runs offline on
 
 ## Rules that override everything else
 
-1. **The repo stays private.** It holds Geoff's voice weights, his reference clip and his recordings. `CONSENT.md` records that he chose this and that it is never made public. Don't make it public, don't add it as a submodule of a public repo, and don't copy `voices/` or the takes anywhere else.
-2. **Voiced audio from a public project is a decision for Geoff.** If the project is public, ask before committing WAVs made with this voice.
+1. **The repo is public (since 2026-12-01), and the voice is still Geoff's.** It holds his voice weights, reference clip and recordings, in its files and history. `CONSENT.md` records his decision. Don't add new voice material to it, don't make it private or public again without his say-so, don't add it as a submodule of another repo, and don't copy `voices/` or the takes anywhere else.
+2. **Voiced audio in a public project is a decision for Geoff.** Ask before committing WAVs made with this voice to any public repo.
 3. **Never push to this repo unless asked.**
 4. Run `tools/check_repo.sh` before any commit or push.
 
