@@ -4,6 +4,8 @@ Geoff's voice as a tool: text in, WAVs out. A fine-tuned VoxCPM2 text-to-speech 
 
 **Private.** This repository holds Geoff's voice weights, his reference clip and his recordings. Keep it private; see `CONSENT.md`.
 
+**New to this repo (human or agent)?** Read `AGENTS.md` first: the rules, the one command to speak, and a map of the folders.
+
 ## Quickstart: a new Mac, from a ZIP
 
 Everything this needs is in the repository itself (`vendor/`): a standalone Python, every Python package, `ffmpeg`, and the three models. So the ZIP is all you download. After that it uses **no network at all**: no Hugging Face, no PyPI, no Homebrew, no GitHub releases. Nothing needs installing first.
@@ -35,10 +37,12 @@ No Qwen model is in this repository. `vendor/README.md` lists every bundled piec
 ## What's here
 
 ```
+AGENTS.md                       start here: rules, commands, map
 quickstart.sh                  set up and test end to end, offline (above)
 vendor/                        everything it needs to run: Python, wheels, ffmpeg, models
 bin/speak                      text -> Geoff's voice (the one entry point)
-voices/geoff-voxcpm2/          the voice: LoRA weights, reference clip, voice.json
+voices/geoff-voxcpm2-v2/       the current voice: LoRA weights, reference clip, voice.json
+voices/geoff-voxcpm2/          voice v1 (kept so projects can pin it)
 setup.sh                       venv + base model, pinned and checked
 train/                         make a new version from new takes
 takes/ script/                 his recordings, the reading script, a manifest
